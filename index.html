@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#08121c">
+<meta name="description" content="Explore stationary distances between confocal parabolic orbits in 3D. Includes a computer-assisted proof of the sharp five-pair bound and reproducible checks.">
+<title>Five stationary pairs • Orbital geometry</title>
+<link rel="stylesheet" href="style.css">
+<script src="solver.js" defer></script>
+<script src="view.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<header><div class="wrap bar">
+ <a class="brand" href="index.html"><svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true"><g stroke-width="1.65"><ellipse cx="18" cy="18" rx="17" ry="7.2" transform="rotate(-39 18 18)" stroke="#48e3c1"/><ellipse cx="18" cy="18" rx="17" ry="7.2" transform="rotate(39 18 18)" stroke="#ffac65"/></g><circle cx="18" cy="18" r="2.6" fill="#fff"/></svg>Orbit Geometry</a>
+ <nav><a href="equilibria.html">Binary equilibria</a><a href="#research">Research</a><a href="https://github.com/Its-Mr-Y/five-stationary-pairs" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a></nav>
+</div></header>
+<main class="wrap">
+<div class="lead"><div><h1>Five stationary pairs</h1>
+ <p>Where is the line between two parabolic orbits perpendicular to both paths?</p></div>
+ <a class="pdf" href="pdf/parabolic-orbits.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M5 3h10l4 4v14H5zM14 3v5h5M9 12h6M9 16h5"/></svg>Read the proof</a></div>
+<div class="lab">
+<section class="scene" aria-label="Orbital simulator">
+<div class="stage"><canvas id="space" aria-label="3D view of two confocal parabolas. Drag to rotate, or use the arrow keys. Use the numbered list to select a pair." tabindex="0"></canvas>
+<canvas id="map" hidden aria-label="Parameter plot where the intersections are stationary pairs"></canvas>
+<div class="topline">
+ <div class="seg"><button id="toSpace" aria-pressed="true">3D orbits</button><button id="toMap" aria-pressed="false">Root plot</button></div>
+ <div id="camera"><button id="minus" class="square" title="Zoom out" aria-label="Zoom out">−</button><button id="plus" class="square" title="Zoom in" aria-label="Zoom in">+</button><button id="resetView" class="square" title="Reset camera" aria-label="Reset camera"><svg viewBox="0 0 24 24"><path d="M3 10a9 9 0 1 1 2.3 8M3 4v6h6"/></svg></button></div>
+</div>
+<div id="tip">Drag to rotate · Scroll to zoom</div>
+</div>
+<div class="legend"><span class="key" id="o1">Orbit 1</span><span class="key orange" id="o2">Orbit 2</span>
+<div id="fly"><label><input type="checkbox" id="planes"> Planes</label><label><input type="checkbox" checked id="lines"> All pairs</label><button id="spin" aria-pressed="false" title="Rotate the view"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>Rotate</button></div>
+</div>
+</section>
+<aside><div class="row"><h2>Orbit settings</h2><button class="minimal" id="restore">Reset</button></div>
+<select id="preset" aria-label="Example geometry">
+<option value="five">Five pairs at 120°</option><option value="three">Nearly opposite axes</option><option value="tilt">Tilted orbital planes</option><option value="custom" disabled>Custom geometry</option></select>
+<div id="controls"></div>
+<button id="sweep" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg><span>Sweep the angle</span></button>
+</aside>
+</div>
+<div class="data">
+ <div class="row"><h2>Stationary pairs <span id="count"></span></h2><button id="export" class="minimal">Export CSV ↓</button></div>
+ <div id="pairlist" aria-label="Select a stationary pair"></div>
+ <p id="status" aria-live="polite"></p>
+</div>
+<section id="research">
+<div><h2>What counts as a pair?</h2><p>Choose one point on each orbit. If moving either point a little along its path produces no first-order change in squared distance, the pair is stationary. A nonzero connecting segment meets both tangents at right angles. Intersections count too.</p>
+<p>The two positions are chosen independently. These lines say nothing about when two objects arrive. The root plot shows where the two derivatives vanish together. Each intersection is one pair.</p></div>
+<div><h2>What the proof covers</h2><p>For two parabolas with a common focus, the angle between their periapsis directions is strictly between 90° and 180° here. The proposed upper bound is five, counting multiplicities. The 120° example attains five. Very near 180°, a stronger bound of three applies.</p>
+<p>The simulation computes distinct real pairs numerically. Very close or repeated solutions can be difficult to separate. The <a href="pdf/parabolic-orbits.pdf">computer-assisted proof</a> uses separate calculations covering the full parameter range. It awaits external review.</p></div>
+<div><h2>Reading the controls</h2>
+<p>Each periapsis points from the focus toward the nearest point on its orbit. Orbit 1 has periapsis distance 1. The ratio sets the distance for orbit 2. Each twist turns the transverse direction out of the plane of the two axes, starting toward the other axis.</p>
+<p>The parameters X and Y locate points along the orbits. Distance is measured in orbit 1 periapsis units. The residual measures how close both derivatives are to zero.</p></div>
+</section>
+<footer><span>AI-assisted research draft · 27 December 2026</span><div><a href="https://hexagonmath.org/pdf/2612.00926v1#page=22">Goel, Conjecture 7.3 ↗</a><a href="https://github.com/Its-Mr-Y/five-stationary-pairs/blob/main/SOURCES.md">All sources ↗</a></div></footer>
+</main>
+</body></html>

@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#08121c">
+<meta name="description" content="Explore the five Lagrange points of a circular binary and see how a uniform force can merge three equilibria.">
+<title>Binary equilibria • Orbit Geometry</title>
+<link rel="stylesheet" href="style.css">
+<style>
+#binary{touch-action:pan-y;cursor:default}
+.topline{pointer-events:none;font-size:12px;color:#b7cedf;font-weight:500}
+.topline>*{background:#071520e6;padding:6px 10px;border-radius:7px;pointer-events:none}
+#arrow{font:13px var(--mono);color:#ffca90}
+.key:before{height:10px;width:10px;border-radius:50%}
+#fly{flex-wrap:wrap}
+.ticklabels{color:var(--muted);font:12px var(--mono);display:flex;justify-content:space-between;margin-top:1px}
+#binaryControls{display:flex;flex-direction:column;gap:19px;flex:1;justify-content:space-evenly}
+#binaryControls p{font-size:13px;color:#aac1d1;line-height:1.55;margin-top:8px}
+#forceOut,#massOut{font-size:15px}
+#forceOut{color:#ffca90}
+#force::-webkit-slider-runnable-track{background:linear-gradient(to right,#334959 var(--start),#ffac65 var(--start) var(--stop),#334959 var(--stop))}
+#force::-moz-range-track{background:linear-gradient(to right,#334959 var(--start),#ffac65 var(--start) var(--stop),#334959 var(--stop))}
+#force::-webkit-slider-thumb{background:#ffcb9d;box-shadow:0 0 0 3px #ffac6519}
+.ticklabels span:nth-child(2){position:absolute;left:50%;transform:translateX(-50%)}
+.ticklabels{position:relative}
+.shortcuts{display:flex;gap:7px;margin-top:14px}
+.shortcuts button{padding:7px 4px;background:#0a1722;color:#c6d9e5;border:1px solid #304554;border-radius:7px;font-size:13px;flex:1;white-space:nowrap}
+.shortcuts button[aria-pressed=true],.shortcuts button:hover{color:#ffca90;border-color:#b98258}
+#detail{border-top:1px solid var(--line);padding-top:15px}
+#detail h3{font-size:15px;margin:0;font-weight:600;color:#f1f8fc}
+#detail p{min-height:4.7em}
+.coord{font:15px/1.45 var(--mono);display:block;margin-top:7px;font-variant-numeric:tabular-nums}
+.coord small{color:#9eb4c6;font-size:13px}
+.coord+.coord{margin-top:0}
+.pair b{font-family:var(--mono);font-size:16px;text-transform:none}
+.pair[aria-pressed=true] b{color:var(--teal)}
+.pair b:before{content:'';width:7px;height:7px;border:1.5px solid currentColor;border-radius:50%}
+.pair[aria-pressed=true] b:before{background:currentColor}
+.pair:last-child:nth-child(odd){display:block}
+#pairlist[data-size="3"]{grid-template-columns:repeat(3,1fr)}
+#status{min-height:1.7em}
+.note{font-size:13px;color:#9db4c7}
+@media(max-width:850px){
+ aside{display:flex;gap:17px;align-items:stretch}
+ #binaryControls{display:grid;grid-template-columns:1fr 1fr;gap:18px 28px}
+ #detail{grid-column:1/-1}#detail p{min-height:0}
+}
+@media(max-width:640px){
+ #binaryControls{display:flex;gap:16px}
+ #pairlist[data-size="3"]{grid-template-columns:repeat(2,1fr)}
+ .topline{font-size:11px}.topline>*{padding:4px 6px}#arrow{font-size:11px}
+ .coord{font-size:14px} .key:before{width:9px;height:9px}
+ .note{font-size:12px}
+}
+</style>
+<script src="equilibria.js" defer></script>
+</head>
+<body>
+<header><div class="wrap bar">
+ <a class="brand" href="index.html"><svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true"><g stroke-width="1.65"><ellipse cx="18" cy="18" rx="17" ry="7.2" transform="rotate(-39 18 18)" stroke="#48e3c1"/><ellipse cx="18" cy="18" rx="17" ry="7.2" transform="rotate(39 18 18)" stroke="#ffac65"/></g><circle cx="18" cy="18" r="2.6" fill="#fff"/></svg>Orbit Geometry</a>
+ <nav><a href="index.html">← Parabolic orbits</a><a href="#research">Research</a><a href="https://github.com/Its-Mr-Y/five-stationary-pairs/blob/main/SOURCES.md" target="_blank" rel="noopener">Sources ↗</a></nav>
+</div></header>
+<main class="wrap">
+<div class="lead"><div><h1>Binary equilibria</h1>
+<p>Where can a small object stay fixed relative to two orbiting masses?</p></div>
+<a class="pdf" href="pdf/rotating-equilibria.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M5 3h10l4 4v14H5zM14 3v5h5M9 12h6M9 16h5"/></svg>Research note</a></div>
+<div class="lab">
+<section class="scene" aria-label="Binary simulation">
+ <div class="stage">
+  <canvas id="binary" aria-label="Equilibria in the rotating plane. Select a point in the list below the plot to inspect it."></canvas>
+  <div class="topline"><span>Rotating frame · <span id="frameCount">5 points</span></span><span id="arrow">F = 0</span></div>
+  <div id="tip">Select a point to inspect it</div>
+ </div>
+ <div class="legend"><span class="key" id="primary">A · 82%</span><span class="key orange" id="secondary">B · 18%</span>
+ <div id="fly"><label><input type="checkbox" checked id="contours"> Contours</label><label><input type="checkbox" id="vectors"> Force arrows</label><label><input type="checkbox" checked id="triangle"> Guides</label></div></div>
+</section>
+<aside>
+ <div class="row"><h2>Binary settings</h2><button class="minimal" id="restore">Reset</button></div>
+ <div id="binaryControls">
+  <div class="range">
+   <div class="row"><label for="mass">Mass fraction of B</label><output id="massOut" for="mass">18%</output></div>
+   <input id="mass" type="range" min="2" max="50" value="18" step="0.5">
+   <div class="ticklabels"><span>2%</span><span>50%</span></div>
+  </div>
+  <div class="range">
+   <div class="row"><label for="force">Applied force</label><output id="forceOut" for="force">0</output></div>
+   <input id="force" type="range" min="-125" max="125" value="0" step="1" aria-describedby="scaleNote">
+   <div class="ticklabels"><span>← Left</span><span>0</span><span>Right →</span></div>
+   <div class="shortcuts"><button data-force="-100">Merge at L₂</button><button data-force="0">No force</button><button data-force="100">Merge at L₃</button></div>
+   <p id="scaleNote">Each side of the slider is scaled to its own merger force. The push acts only on the small object.</p>
+  </div>
+  <div id="detail"><h3 id="inspect">L₄ · Triangular point</h3><p id="explain"></p></div>
+ </div>
+ <button id="sweep" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path id="playIcon" d="M8 5v14l11-7z"/></svg><span>Sweep the force</span></button>
+</aside>
+</div>
+<section class="data">
+ <div class="row"><h2>Equilibrium positions <span id="count">5</span></h2><span class="note">Unit separation</span></div>
+ <div id="pairlist" aria-label="Select an equilibrium"></div>
+ <p id="status"></p>
+</section>
+<section id="research">
+<div><h2>Five Lagrange points</h2><p>The two masses circle their common center of mass, marked by a cross. The view turns with them. With no extra force, gravity balances the centrifugal effect at three points on the horizontal axis and two points that each form an equilateral triangle with A and B.</p><p>The distance between A and B, total mass, angular speed and gravitational constant are each set to one. The curves trace equal values of the effective potential. Arrows show the direction of acceleration for an object at rest in this frame.</p></div>
+<div><h2>How three points merge</h2><p>Try “Merge at L₃”. A uniform push to the right makes the two off-axis points approach the leftmost point. At the threshold they coincide. A stronger push leaves only the three points on the axis.</p><p>The labels follow the original Lagrange points as the push changes. At a merger, the derivative of the force field has zero determinant. That signals a degeneracy. It does not by itself establish orbital stability.</p></div>
+<div><h2>What the count means</h2><p>The plot counts distinct real positions using numerical bisection on the axis and circle intersections off it. The residual measures the remaining acceleration at a computed position.</p><p>The <a href="pdf/rotating-equilibria.pdf">research note</a> studies a broader algebraic count that includes complex coordinates, signed distances and multiplicities. The binary example illustrates the equations. The proposed proofs await external review.</p></div>
+</section>
+<footer><span>AI-assisted research draft · 27 December 2026</span><div><a href="index.html">← Parabolic orbits</a><a href="https://github.com/Its-Mr-Y/five-stationary-pairs/blob/main/SOURCES.md">Sources ↗</a></div></footer>
+</main>
+</body>
+</html>

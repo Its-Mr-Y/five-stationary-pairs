@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.pdf binary
+*.bin binary
+orbit-checks/cusp.txt -text
+orbit-checks/cusp.txt whitespace=cr-at-eol
