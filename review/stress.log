@@ -1,0 +1,13 @@
+Example a=h=1/2, b=1, d=W=0: (7, 7, 5)
+distinct inputs: 8549
+category, bound, sample count, histogram of upper bounds after checking symmetric fibers
+explicit 5 90 {3: 8, 5: 82}
+general 5 4000 {1: 964, 3: 3036}
+near135 5 418 {3: 100, 5: 318}
+one-axis-excess 5 434 {}
+opposite 3 1653 {1: 1221, 3: 432}
+opposite 5 268 {1: 196, 3: 72}
+resolved-false-positives 5 313 {}
+sevenfold 5 840 {1: 353, 3: 487}
+symmetric 5 1280 {1: 279, 3: 978, 5: 23}
+Unresolved cases exceeding the claimed bound: {}

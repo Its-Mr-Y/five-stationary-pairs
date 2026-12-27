@@ -154,7 +154,9 @@
     return [...roots];
   }
 
-  function solve(params) {
+  function solve(params, {hessianTolerance=5e-8} = {}) {
+    if (!Number.isFinite(hessianTolerance) || hessianTolerance < 0)
+      throw new RangeError("Use a finite nonnegative Hessian tolerance.");
     const geo = geometry(params);
     const {u2, m1, m2} = geo, h = params.h;
     const a = -u2[0], Z = m1[1] * u2[1], J = h * m2[0];
@@ -194,7 +196,9 @@
       const H = 3 * y * y + a * x * x + 2 * Z * x + D;
       const span = Math.hypot(A - H, 2 * B);
       const lo = (A + H - span) / 2, hi = (A + H + span) / 2;
-      const tol = 5e-8 * Math.max(1, Math.abs(lo), Math.abs(hi));
+      // The family near 164.2 degrees has simple roots with unusually small
+      // curvature. This label tolerance never changes root isolation or matching.
+      const tol = hessianTolerance * Math.max(1, Math.abs(lo), Math.abs(hi));
       const type = Math.min(Math.abs(lo), Math.abs(hi)) <= tol ? "degenerate"
         : lo > 0 ? "minimum" : hi < 0 ? "maximum" : "saddle";
 

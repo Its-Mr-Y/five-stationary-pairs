@@ -1,0 +1,17 @@
+-1 chart 1 count 367 fails 0
+-1 chart 2 count 1116 fails 0
+-1 chart 3 count 29335 fails 0
+-1 chart 4 count 29336 fails 0
+1 chart 1 count 29779 fails 0
+1 chart 2 count 31162 fails 0
+1 chart 3 count 35899 fails 0
+1 chart 4 count 35900 fails 0
+Verified partition sg=1, chart=1, leaves=222
+Verified partition sg=1, chart=2, leaves=692
+Verified partition sg=1, chart=3, leaves=2369
+Verified partition sg=1, chart=-3, leaves=1
+Verified partition sg=-1, chart=1, leaves=184
+Verified partition sg=-1, chart=2, leaves=375
+Verified partition sg=-1, chart=3, leaves=14110
+Verified partition sg=-1, chart=-3, leaves=1
+Replayed 17954 accepted cusp boxes, 2105 global quadratic tests, 165692 Bernstein nodes, max depth 9

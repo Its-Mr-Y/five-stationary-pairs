@@ -2,6 +2,8 @@
 
 *Computer-assisted proof manuscript, 27 December 2026. AI-assisted research draft for external review. Priority remains unverified.*
 
+The [review supplement](review/extension.md) extends the construction of five distinct pairs to every angle strictly between $90^\circ$ and $\arccos(-5/(3\sqrt3))\approx164.20683^\circ$.
+
 ## Result and scope
 
 Let $P_1,P_2$ be parabolas in Euclidean three-space with the same focus. Write $u_i$ for the unit vector from the focus to the vertex of $P_i$. Suppose

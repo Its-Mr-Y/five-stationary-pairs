@@ -14,3 +14,30 @@ aside{display:flex;flex-direction:column;padding:clamp(18px,1.65vw,26px);gap:18p
 @media(max-width:850px){.lab{grid-template-columns:1fr}.stage{min-height:420px}aside{display:grid;grid-template-columns:1fr 1fr;gap:15px 28px;align-items:center}#controls{grid-column:1 / -1;display:grid;grid-template-columns:1fr 1fr;gap:14px 28px}#sweep{grid-column:1/-1}nav{gap:14px;font-size:13px}#research{grid-template-columns:1fr;gap:25px}footer{align-items:flex-start;flex-direction:column}.number small{display:none}}
 @media(max-width:640px){.wrap{width:92%}.bar{min-height:56px}.brand{font-size:16px;gap:7px}.brand svg{width:27px}nav a:nth-child(2){display:none}nav{gap:12px;font-size:12px}.lead{flex-wrap:wrap;padding:22px 0 15px;gap:12px}.lead p{font-size:14px}.pdf{font-size:13px;padding:6px 11px}.stage{min-height:clamp(340px,85vw,420px)}.topline{inset:10px 10px auto}.seg button{font-size:12px;padding:5px 8px}#camera .square{width:31px;height:31px}.legend{flex-wrap:wrap;padding:10px 14px;gap:10px 20px}#fly{width:100%;justify-content:space-between}#tip{font-size:11px;left:12px;bottom:9px}aside{display:flex;align-items:stretch;gap:13px;padding:16px}#controls{gap:12px 20px}.range label,.range output{font-size:13px}.range .row{flex-wrap:wrap;gap:2px 6px}.data{margin-top:18px}#pairlist{grid-template-columns:repeat(2,minmax(0,1fr))}.pair:last-child:nth-child(odd){grid-column:1/-1;display:flex;justify-content:space-between}.pair:last-child:nth-child(odd) .number{margin:0}.number small{display:inline}#status{font-size:12px}footer div{font-size:13px;gap:14px}}
 @media(max-width:380px){nav a:last-child{display:none}#controls{grid-template-columns:1fr}}
+/* Guided family. The ruler is rescaled at each step and keeps Y order. */
+#guided{display:flex;flex-direction:column;flex:1;justify-content:space-evenly;gap:16px;min-width:0}
+#milestones{display:flex;gap:8px;margin-top:-7px}
+#milestones button{flex:1;padding:5px 4px;font:13px/1.6 var(--mono);background:#0b1925;border:1px solid #304655;border-radius:6px}
+#milestones button[aria-pressed=true]{border-color:#428c83;background:#143539;color:var(--teal)}
+.facts{font-size:13px;color:#adbfce;display:grid;gap:6px}
+.facts .row{gap:3px;flex-wrap:wrap}
+.facts .row>:last-child{font:13px/1.6 var(--mono);color:#ecf3fa}
+.explain{border-top:1px solid var(--line);padding-top:13px}
+.explain h3{margin:0;font-size:16px;font-weight:600;letter-spacing:-.2px}
+.explain p{font-size:13px;color:#b1c3d2;margin:5px 0 8px;line-height:1.55}
+#separation{background:#0b1926;border-top:1px solid #203545;padding:10px 18px 8px}
+#separation .row{font-size:12px;color:#b5c9d7;gap:8px;flex-wrap:wrap}
+#separation strong{font-weight:550;color:#ffbb81}
+#spacing{font-family:var(--mono)}
+#ruler{position:relative;margin:6px 33px 0;height:47px}
+#ruler:before{content:'';position:absolute;top:13px;left:0;right:0;height:1px;background:linear-gradient(90deg,#ffae6f90,#935d3f,#ffae6f90)}
+#ruler button{position:absolute;top:0;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:3px;padding:1px 0;color:#b9ccda;font:12px/1.4 var(--mono)}
+#ruler button i{display:grid;place-items:center;color:#ffbd83;border:1px solid #da9861;background:#152635;border-radius:100%;font:600 12px system-ui,sans-serif;width:25px;height:25px}
+#ruler button:hover i,#ruler button[aria-pressed=true] i{background:#ffbb81;color:#08121c;border-color:#ffbb81;box-shadow:0 0 0 4px #ffb37420}
+#ruler button[aria-pressed=true]{color:#fff}
+.number small:first-child{color:#ebaa72;margin-left:0;font:14px var(--mono)}
+footer div{flex-wrap:wrap}
+@media(max-width:1050px){.number{font-size:17px}}
+@media(max-width:850px){#guided{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:14px 24px}#milestones{grid-row:2}#guided .facts{grid-row:1;grid-column:2}.explain{grid-column:2;grid-row:2/4}#guided:has(#milestones[hidden]){display:flex;align-items:stretch}.number small:first-child{display:inline}#separation{padding:9px 12px 6px}}
+@media(max-width:640px){#guided{display:flex;align-items:stretch}#separation .row{font-size:11px}#ruler button{font-size:11px}#ruler{margin-inline:22px}.number{font-size:17px}footer div{gap:10px 14px}}
+@media(max-width:390px){#ruler button{font-size:10px}#ruler button:not(:first-child):not(:last-child) span{display:none}.number{font-size:15px}}
