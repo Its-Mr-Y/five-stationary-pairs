@@ -1,6 +1,6 @@
 # Lean proofs for stationary pairs on confocal parabolas
 
-**The general five-pair upper bound remains conditional.** The project proves the exact 164.2° example, a sharp angle threshold for one family of planes, and an all-orientation theorem near opposition. The last theorem in [Results.lean](Results.lean) names the two outstanding sets of sign inequalities. A successful build leaves those hypotheses in place.
+**The general five-pair upper bound remains conditional.** The project proves the exact 164.2° example, a sharp angle threshold for one family of planes, and an all-orientation theorem near opposition. The last theorem in [CheckSlopes.lean](CheckSlopes.lean) names the two outstanding sets of sign inequalities. A successful build leaves those hypotheses in place.
 
 [Manuscript](../five-pairs.md) · [Goel’s Conjecture 6.2](https://github.com/david44hello/paper_confocal-conics-stationary-points/blob/v2/tex/P056_v2.tex#L1079-L1083) · [Proof of the symmetric threshold](Threshold.md) · [Near-opposition proof](NearOpposition.md) · [Build and audit log](build.log) · [Sources](../SOURCES.md)
 
@@ -22,22 +22,22 @@ The symmetric family has $W=0$ with either $b^2=1,d=0$ or $d^2=1,b=0$. One orbit
 
 ## What the full proof still requires
 
-[Results.five_if_remaining](Results.lean) has the following type, with namespace qualifiers shortened.
+[CornerTables.five_if_remaining](CheckSlopes.lean) has the following type, with namespace qualifiers shortened.
 
 ~~~lean
-(ordinary : Ordinary.Remaining) → (corner : Results.OtherFaces) →
+(ordinary : Ordinary.Remaining) → (rescaled : CornerTables.Remaining) →
   Domain.AllLengths 5 ∧ Domain.GeometricBound 5
 ~~~
 
 Each outstanding [Domain.Test](Domain.lean) must hold at **every physical point of a box**. It says that every real zero of the associated quintic has strictly positive derivative. The projection slope is specified by the tree. The arguments to the theorem remain genuine mathematical obligations even when the axiom audit passes.
 
-| Recorded region | Sign-test leaves | Discharged inside Lean | Outstanding |
+| Recorded region | Sign-test leaves | Kernel-verified signs | Outstanding |
 | --- | ---: | ---: | ---: |
 | Ordinary charts | 10,040 | 3 | 10,037 |
-| Rescaled charts | 17,954 | 2 | 17,952 |
-| Total | 27,994 | 5 | 27,989 |
+| Rescaled charts | 17,954 | 283 | 17,671 |
+| Total | 27,994 | 286 | 27,708 |
 
-[PlanData.lean](PlanData.lean) checks both ordinary trees, all eight rescaled trees, and the original counts. [OrdinaryPlan.lean](OrdinaryPlan.lean) proves three ordinary leaves in the negative orientation chart. [CornerEval.lean](CornerEval.lean) proves both complete $E=-1$ faces, each a single leaf. [Results.outstanding](Results.lean) checks the two residual counts. The counts refer to this partition and do not measure the fraction of parameter space proved.
+[PlanData.lean](PlanData.lean) checks both ordinary trees, all eight rescaled trees, and the original counts. [OrdinaryPlan.lean](OrdinaryPlan.lean) proves three ordinary leaves in the negative orientation chart. [CornerEval.lean](CornerEval.lean) proves both complete $E=-1$ faces, each a single leaf. [CheckZero.lean](CheckZero.lean) verifies 249 more boxes at slope zero. [CheckSlopes.lean](CheckSlopes.lean) verifies the 32 boxes with slopes $+1$ and $-2$. The only remaining corner slopes are $-1$, $+1/2$ and $-1/2$. [Ordinary.outstanding](OrdinaryPlan.lean) and [CornerTables.outstanding](CornerTables.lean) check the residual counts. The counts refer to this partition and do not measure the fraction of parameter space proved.
 
 The [external integer replay](../review/run_all.py) remains separate evidence for the full calculation. Lean uses the [ordinary trace](../review/plan.txt) and [corner trace](corner.txt) as subdivision instructions. [PlanReader.lean](PlanReader.lean) converts them into terms so that the kernel can check their properties. The corner trace can be regenerated with [trace-corner.ps1](trace-corner.ps1). No prior success log supplies a proof.
 
@@ -47,8 +47,14 @@ The [external integer replay](../review/run_all.py) remains separate evidence fo
 2. [Slope.lean](Slope.lean) and [Cubic.lean](Cubic.lean) construct a degree-nine projection using a cubic Bézout matrix. [Presentation.lean](Presentation.lean) and [LocalProducts.lean](LocalProducts.lean) control multiplicities even when projected coordinates coincide.
 3. [LocalLength.lean](LocalLength.lean) and [Multiplicity.lean](Multiplicity.lean) use the stabilized complex dimension of the quotient by $F,G,(X-r)^N,(Y-s)^N$ at each real solution $(r,s)$. They prove finiteness and stabilization. The normalized length bound and the physical distinct-point bound are separate statements.
 4. [FivePairs.lean](FivePairs.lean) uses Rolle’s theorem with multiplicities. [Compact.lean](Compact.lean) and [Bernstein.lean](Bernstein.lean) justify testing two compact intervals and subdividing tensor controls. [NearOpposition.lean](NearOpposition.lean) discharges the region close to 180° by an analytic argument.
-5. [KZero.lean](KZero.lean) proves the first five projected coefficient identities at slope zero. [Ordinary.lean](Ordinary.lean) and [Rescaled.lean](Rescaled.lean) certify inequalities using directed integer arithmetic. The other slope magnitudes need coefficient identities and verified enclosures connected to the actual leaves. Opposite signs are related by [CornerEval.opposite_slope](CornerEval.lean).
-6. [LoadControls.lean](LoadControls.lean) verifies the conversion from sparse polynomials to rounded Bernstein coefficients. [Packed.lean](Packed.lean) and [PackedTensor.lean](PackedTensor.lean) justify the integer midpoint and sign operations in parallel. [PackedBox.lean](PackedBox.lean) checks one example with 7,260 copies of a common enclosure. The full varying coefficient table and its traversal through the parameter trees have yet to be certified.
+5. [KZero.lean](KZero.lean) proves the first five projected coefficient identities at slope zero. [Ordinary.lean](Ordinary.lean) and [Rescaled.lean](Rescaled.lean) certify inequalities using directed integer arithmetic. [Nonzero.lean](Nonzero.lean) and [Expanded.lean](Expanded.lean) establish exact formulas for the five leading coefficients after the monic term, for every real projection slope. [Cleared.lean](Cleared.lean) removes the ordinary chart denominators. [Checker.test](Checker.lean) proves a sufficient sign test using the resulting polynomials.
+6. [LoadControls.lean](LoadControls.lean) verifies the conversion from sparse polynomials to rounded Bernstein coefficients. [Packed.lean](Packed.lean), [PackedTensor.lean](PackedTensor.lean) and [PackedAxis.lean](PackedAxis.lean) justify parallel integer midpoint and sign operations and subdivision along arbitrary axes for a fixed pair of tables. [PackedBox.lean](PackedBox.lean) checks one example with 7,260 copies of a common enclosure. The full varying coefficient table and its traversal through the parameter trees have yet to be certified.
+
+## Running the rescaled checker
+
+[FaceInputs.lean](FaceInputs.lean) proves directed bounds on the coordinates of each box, including the division and square roots. The integer rows at [slope 1](TableOne.lean), [slope 1/2](TableHalf.lean) and [slope 2](TableTwo.lean) are checked against the exact formulas. [CornerEval.opposite_slope](CornerEval.lean) handles sign changes. [Rows.lean](Rows.lean) proves that passing these tests implies the corresponding real inequalities.
+
+[FastInputs.lean](FastInputs.lean) proves a faster evaluation method gives the same Boolean answer. [Checker.corners](Checker.lean) proves that a successful evaluation of the eight trees suffices. All 17,954 boxes passed in the [recorded execution](faces.log). The run can be reproduced after building with `lake env lean --run RunFaces.lean` from this directory. [RunFaces.lean](RunFaces.lean) exits with an error on any failed face. A run is separate computational evidence. Its output is never used as a theorem or added as an axiom.
 
 ## Reproduce the build
 

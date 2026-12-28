@@ -11,6 +11,12 @@ public import Rescaled
 public import Results
 public import PackedBox
 public import LoadControls
+public import ZeroFaces
+public import Nonzero
+public import PackedAxis
+public import FastInputs
+public import CheckSlopes
+public import Checker
 
 @[expose] public section
 
@@ -68,5 +74,26 @@ theorem five_of_certificates (a b c d e f g h i : ℝ)
 #print axioms FivePairs.Results.outstanding
 #check FivePairs.Results.five_if_remaining
 #print axioms FivePairs.Results.five_if_remaining
+
+#print axioms FivePairs.Nonzero.coefficients
+#print axioms FivePairs.FaceInputs.sound
+#print axioms FivePairs.Scan.size_nonzero
+#print axioms FivePairs.Scan.faces
+#check FivePairs.Scan.five_if_remaining
+#print axioms FivePairs.Scan.five_if_remaining
+
+#print axioms FivePairs.Expanded.coefficients
+#print axioms FivePairs.Packed.Axis.checked_of_visit
+#print axioms FivePairs.FastInputs.tree_eq
+#print axioms FivePairs.CornerTables.valid
+#print axioms FivePairs.CornerTables.sound
+#print axioms FivePairs.CornerTables.outstanding
+#print axioms FivePairs.Clear.identity
+#print axioms FivePairs.Checker.test
+#print axioms FivePairs.Checker.corners
+#check FivePairs.Checker.five_of_execution
+#print axioms FivePairs.Checker.five_of_execution
+#check FivePairs.CornerTables.five_if_remaining
+#print axioms FivePairs.CornerTables.five_if_remaining
 
 end FivePairs

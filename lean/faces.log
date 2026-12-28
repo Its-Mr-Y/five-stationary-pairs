@@ -1,0 +1,14 @@
+Lean 4.37.1 executable check of all eight rescaled faces
+This log records program output. It is not imported as a kernel proof.
+
+Reproduce from the lean directory with lake env lean --run RunFaces.lean
+
+Passed face 0, orientation -1, 184 boxes, 2090 ms
+Passed face 1, orientation -1, 375 boxes, 4533 ms
+Passed face 3, orientation -1, 1 boxes, 4 ms
+Passed face 0, orientation 1, 222 boxes, 2415 ms
+Passed face 1, orientation 1, 692 boxes, 8277 ms
+Passed face 3, orientation 1, 1 boxes, 3 ms
+Passed face 2, orientation 1, 2369 boxes, 35070 ms
+Passed face 2, orientation -1, 14110 boxes, 232431 ms
+All eight rescaled faces passed.

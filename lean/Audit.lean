@@ -23,6 +23,9 @@ run_cmd do
   for required in [``FivePairs.Exact164.simulation, ``FivePairs.Threshold.geometric_maximum,
       ``FivePairs.Results.three_maximum, ``FivePairs.Results.five_if_remaining,
       ``FivePairs.Ordinary.verified, ``FivePairs.CornerEval.corner7_verified,
+      ``FivePairs.Checker.test, ``FivePairs.Checker.corners,
+      ``FivePairs.CornerTables.five_if_remaining, ``FivePairs.FastInputs.tree_eq,
+      ``FivePairs.Packed.Axis.checked_of_visit, ``FivePairs.Scan.five_if_remaining, ``FivePairs.Nonzero.coefficients,
       ``FivePairs.PackedBox.five, ``FivePairs.Bernstein.load_poly] do
     unless names.contains required do
       throwError "Missing expected theorem {required} in the audit"
