@@ -10,7 +10,7 @@ $$
 
 then the squared distance on their product has at most **three** real stationary pairs, counted with local complex intersection multiplicity. This bound is sharp for every such $c$. It covers arbitrary positive periapsis distances and arbitrary relative positions of the orbital planes.
 
-The question of an upper bound of five for the full interval $-1<c<0$ is [Conjecture 7.3 of Goel's preprint](https://hexagonmath.org/pdf/2612.00926v1#page=22). This appendix proves the stronger bound of three on the indicated subinterval. The [main argument](five-pairs.md) treats the remaining obtuse angles. Here $\lambda$ denotes the periapsis scale called $h$ in the main argument. The letter $h$ below has a different local meaning. The proof uses a one-dimensional minimization followed by Rolle's theorem. Two elementary scalar inequalities are checked by exact rational arithmetic in the accompanying file [check_collar.py](checks/check_collar.py).
+The interval $-1<c<0$ is the obtuse-angle case of [Conjecture 6.2 in Goel’s revised preprint](https://github.com/david44hello/paper_confocal-conics-stationary-points/blob/v2/tex/P056_v2.tex#L1079-L1083) (version 2, 23 December 2026). This appendix proves the stronger bound of three on the indicated subinterval. The [main argument](five-pairs.md) treats the remaining obtuse angles. Here $\lambda$ denotes the periapsis scale called $h$ in the main argument. The letter $h$ below has a different local meaning. The proof uses a one-dimensional minimization followed by Rolle's theorem. Two elementary scalar inequalities are checked by exact rational arithmetic in the accompanying file [check_collar.py](checks/check_collar.py).
 
 ## Coordinates and estimates
 

@@ -14,7 +14,7 @@ $$
 
 Then the squared distance function on $P_1\times P_2$ has at most **five real stationary pairs**, counted with their local complex intersection multiplicities. Five distinct pairs occur for every periapsis angle strictly between $90^\circ$ and $135^\circ$ for suitable orbits. For angles sufficiently close to $180^\circ$, the sharp maximum drops to three.
 
-The bound addresses [Conjecture 7.3 of Dave Goel's December 2026 preprint](https://hexagonmath.org/pdf/2612.00926v1#page=22), with additional sharpness results. The preprint supplies the question, the original cubic equations and the projection technique. The proof here uses a fourth-derivative test, a rescaling at a sevenfold collision, and the separate elimination argument in [the appendix](parabolas.md). It does not require the preprint's non-obtuse bound.
+The bound addresses the obtuse-angle case of [Conjecture 6.2 in Dave Goel’s revised preprint](https://github.com/david44hello/paper_confocal-conics-stationary-points/blob/v2/tex/P056_v2.tex#L1079-L1083) (version 2, 23 December 2026), with additional sharpness results. The preprint supplies the question, the original cubic equations and the projection technique. The proof here uses a fourth-derivative test, a rescaling at a sevenfold collision, and the separate elimination argument in [the appendix](parabolas.md). It does not require the preprint's non-obtuse bound.
 
 Stationarity here means that the segment joining the two points is perpendicular to both orbit tangents, with intersections included. The two points may be chosen independently along the two paths. A stationary pair can be a saddle. The count refers to orbit geometry. It imposes no condition that the bodies arrive at the two points simultaneously.
 

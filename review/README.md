@@ -4,7 +4,7 @@
 
 **27 December 2026 · The review found no counterexample or fatal proof gap. Priority remains unconfirmed.**
 
-Five AI reviewers worked in separate contexts. They examined the mathematics, verification code and prior literature, then cross-checked the integer replay and the stronger family of examples. The lead agent reran the published proof, built a separate integer verifier for the ordinary region and consolidated the checks. The reviewers share a model family and mathematical assumptions. External peer review and proof-assistant certification remain outstanding.
+Five AI reviewers worked in separate contexts. They examined the mathematics, verification code and prior literature, then cross-checked the integer replay and the stronger family of examples. The lead agent reran the published proof, built a separate integer verifier for the ordinary region and consolidated the checks. The reviewers share a model family and mathematical assumptions. External peer review and a complete formal proof remain outstanding. A [subsequent Lean formalization](../lean/) verifies selected mathematical steps. It does not certify the computational logs below.
 
 The review covers the [five-pair manuscript](../five-pairs.md) and its [nearly opposite appendix](../parabolas.md) at [commit 879ebbad](https://github.com/Its-Mr-Y/five-stationary-pairs/commit/879ebbadbb4c6842f7ff9a0ef764e6caac624b3f). The rotating-equilibria manuscripts and the browser interface fall outside this review.
 
@@ -82,7 +82,7 @@ The [ordinary verifier](verify-ordinary.ps1) uses the checked-in [plan](plan.txt
 
 ### Files and provenance
 
-The original 38-file review archive contained 25 review files and 13 shared inputs. This directory preserves the review, code, plan and logs, adds the [complete runner](run_all.py) and refers directly to the two manuscripts, the [collar check](../checks/check_collar.py) and [orbit-checks](../orbit-checks/). The shared inputs matched the reviewed revision after line-ending normalization. The manuscript now links to the supplement.
+The original 38-file review archive contained 25 review files and 13 shared inputs. This directory preserves the review, code, plan and logs, adds the [complete runner](run_all.py) and refers directly to the two manuscripts, the [collar check](../checks/check_collar.py) and [orbit-checks](../orbit-checks/). The shared inputs matched the reviewed revision after line-ending normalization. The manuscript now links to the supplement and cites the current numbering of Goel’s Conjecture 6.2. These editorial changes leave the reviewed mathematics unchanged.
 
 Section 6 of the [manuscript](../five-pairs.md) describes the original calculation. Both generated data files were byte-identical to the public commit on Windows. The [rerun log](rerun.log) matches the [published log](../orbit-checks/results.txt) after line-ending normalization. The SHA-256 hashes below identify the archived bytes. The checked-in `cusp.txt` uses CRLF, so regeneration on a system using LF can change its byte hash while preserving the same rows.
 

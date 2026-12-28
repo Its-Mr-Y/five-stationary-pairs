@@ -1,10 +1,12 @@
 # Five stationary pairs
 
-[Open the orbit simulation](https://its-mr-y.github.io/five-stationary-pairs/) · [Explore binary equilibria](https://its-mr-y.github.io/five-stationary-pairs/equilibria.html) · [Extended proof](pdf/extension.pdf) · [AI review and code](review/) · [Sources](SOURCES.md)
+[Open the orbit simulation](https://its-mr-y.github.io/five-stationary-pairs/) · [Explore binary equilibria](https://its-mr-y.github.io/five-stationary-pairs/equilibria.html) · [Main PDF](pdf/parabolic-orbits.pdf) · [Extended proof](pdf/extension.pdf) · [Lean proofs](lean/) · [AI review and code](review/) · [Sources](SOURCES.md)
 
 Imagine a straight segment connecting two parabolic orbits around the same star. At which positions does it meet both paths at right angles? Those pairs, together with intersections, are stationary points of the squared distance. Each point can move independently along its own orbit. No timing or collision prediction is implied.
 
-This project presents an **AI-assisted computer proof for independent review**. For two confocal parabolas whose periapsis directions make an angle strictly between 90° and 180°, the proposed sharp upper bound is **five real stationary pairs**, counted with local complex intersection multiplicity. The question appears as [Conjecture 7.3 in Dave Goel's preprint](https://hexagonmath.org/pdf/2612.00926v1#page=22). The argument has not undergone external peer review. Historical priority is unverified.
+This project presents an **AI-assisted computer proof for independent review**. For two confocal parabolas whose periapsis directions make an angle strictly between 90° and 180°, the proposed sharp upper bound is **five real stationary pairs**, counted with local complex intersection multiplicity. This is the obtuse-angle case of [Conjecture 6.2 in Dave Goel’s revised preprint](https://github.com/david44hello/paper_confocal-conics-stationary-points/blob/v2/tex/P056_v2.tex#L1079-L1083) (version 2, 23 December 2026). The argument has not undergone external peer review. Historical priority is unverified.
+
+[Lean 4 has verified parts of the argument](lean/). For a fixed degree-nine projection, the sign conditions imply at most five real roots counted with multiplicity. Lean also verifies the sign-test logic and parts of the example below. The geometric reduction, actual parameter certificates and nearly opposite case still require formalization.
 
 ## Five distinct pairs at 164.2°
 

@@ -1,0 +1,18 @@
+ℹ [4417/4425] Built Construction (5.4s)
+info: Construction.lean:200:0: 'FivePairs.Construction.initial_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Construction.lean:201:0: 'FivePairs.Construction.endpoint_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4419/4425] Built FivePairs (5.6s)
+info: FivePairs.lean:111:0: 'FivePairs.five_of_quintic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FivePairs.lean:181:0: 'FivePairs.Rescaling.five_of_rescaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4421/4425] Built Compact (5.6s)
+info: Compact.lean:168:0: 'FivePairs.Compact.upward_of_charts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Compact.lean:169:0: 'FivePairs.Compact.Certified.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Compact.lean:170:0: 'FivePairs.Compact.upward_of_certificates' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4423/4425] Built OrbitChecks (4.3s)
+info: OrbitChecks.lean:29:0: 'FivePairs.five_of_quintic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OrbitChecks.lean:30:0: 'FivePairs.five_of_charts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OrbitChecks.lean:31:0: 'FivePairs.five_of_certificates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OrbitChecks.lean:32:0: 'FivePairs.Rescaling.five_of_rescaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OrbitChecks.lean:33:0: 'FivePairs.Construction.initial_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OrbitChecks.lean:34:0: 'FivePairs.Construction.endpoint_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (4425 jobs).
