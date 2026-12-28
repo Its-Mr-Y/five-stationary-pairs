@@ -1,5 +1,7 @@
 # At most three stationary distances for nearly opposite parabolic orbits
 
+**Yanni Roguski**
+
 ## Statement
 
 Let two Keplerian parabolas in three-dimensional Euclidean space share a focus. Write $c$ for the dot product of their unit periapsis directions. If

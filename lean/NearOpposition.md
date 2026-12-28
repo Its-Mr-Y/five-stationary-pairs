@@ -1,5 +1,7 @@
 # Three stationary pairs near opposition
 
+**Yanni Roguski**
+
 Let $c$ be the dot product of the two unit periapsis directions. In the range $-1<c\le -1+10^{-5}$, [three_points](NearOpposition.lean) gives at most **three distinct real stationary point pairs** for arbitrary orbital planes and positive periapsis distances. In the normalized cubic system, [three_lengths](NearOpposition.lean) bounds the sum of local complex intersection multiplicities at the real solutions by three. [Results.three_maximum](Results.lean) shows that some choice of planes attains three distinct pairs for each prescribed pair of positive distances. This page describes the analytic argument behind the Lean proof. All terminating decimals denote exact rationals.
 
 ## Choosing a single direction

@@ -1,5 +1,7 @@
 # A sharp bound of five for stationary distances between confocal parabolic orbits with an obtuse angle
 
+**Yanni Roguski**
+
 *Computer-assisted proof manuscript, 27 December 2026. AI-assisted research draft for external review. Priority remains unverified.*
 
 The [review supplement](review/extension.md) extends the construction of five distinct pairs to every angle strictly between $90^\circ$ and $\arccos(-5/(3\sqrt3))\approx164.20683^\circ$.

@@ -72,3 +72,5 @@ The last three commands regenerate the coefficients and verify the compact param
 | Two-site elimination | 38, 20 and 96 in both test fields |
 
 The research drafts and software were developed with OpenAI Codex and Astra 6.3, including FreeHand agents. The [source guide](SOURCES.md) identifies prior methods, the questions under study and the limits of the claims. Corrections and independent reproductions are welcome.
+
+**Yanni Roguski**

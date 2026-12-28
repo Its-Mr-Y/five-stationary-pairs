@@ -1,5 +1,7 @@
 # Degenerate equilibria under a uniform force
 
+**Yanni Roguski**
+
 **Companion to Counting equilibria of rotating Newtonian point masses**
 
 A uniform force in the rotating frame changes the balance equation to $\Phi(q)=h$, where $\Phi(q)=q-\sum_i m_i(q-c_i)/\|q-c_i\|^3$. The applied force is $-h$ in these units. If simple equilibria merge at a finite noncollision point, the implicit function theorem forces $\det D\Phi(q)=0$.

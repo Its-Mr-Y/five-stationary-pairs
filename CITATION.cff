@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please credit Yanni Roguski when citing this research."
+title: "Five stationary pairs for confocal parabolic orbits"
+authors:
+  - family-names: Roguski
+    given-names: Yanni
+repository-code: "https://github.com/Its-Mr-Y/five-stationary-pairs"
+url: "https://its-mr-y.github.io/five-stationary-pairs/"
+date-released: 2026-12-27
+preferred-citation:
+  type: report
+  title: "Five stationary pairs for confocal parabolic orbits"
+  authors:
+    - family-names: Roguski
+      given-names: Yanni
+  year: 2026
+  url: "https://its-mr-y.github.io/five-stationary-pairs/pdf/parabolic-orbits.pdf"

@@ -71,3 +71,5 @@ For every $a$ the ratio $\lambda=a/2$ gives the two off-axis solutions $(0,\pm\s
 At $a=5/(3\sqrt3)$ the particular contact ratio $\lambda_0=3\sqrt3/8$ gives only one distinct real pair, $(\sqrt2/4,0)$. Its local intersection multiplicity is five. [Endpoint.lean](Endpoint.lean) proves the explicit local algebra isomorphism with $\mathbb C[Y]/(Y^5)$ at every truncation order $N\ge5$, and [Symmetric.lean](Symmetric.lean) identifies the resulting stable dimension with the common local length definition.
 
 The argument uses no numerical subdivision certificates. Its hypotheses and conclusions can be checked with the [Lean project instructions](README.md).
+
+**Yanni Roguski**

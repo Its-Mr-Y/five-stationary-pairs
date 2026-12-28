@@ -1,5 +1,7 @@
 # Counterexample search and a larger interval attaining five
 
+**Yanni Roguski**
+
 Supplement to [the five-pair manuscript](../five-pairs.md) · [PDF](../pdf/extension.pdf) · [Live example](https://its-mr-y.github.io/five-stationary-pairs/) · [Full review](README.md) · [Prior work](PRIOR-ART.md)
 
 For each angle $\theta$ strictly between $90^\circ$ and

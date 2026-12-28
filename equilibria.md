@@ -1,5 +1,7 @@
 # Counting equilibria of rotating Newtonian point masses
 
+**Yanni Roguski**
+
 **Research note · 27 December 2026 · Proofs for independent review**
 
 ## Summary
