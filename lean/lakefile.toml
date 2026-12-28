@@ -8,4 +8,4 @@ rev = "58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf"
 
 [[lean_lib]]
 name = "OrbitChecks"
-roots = ["FivePairs", "Compact", "Construction", "OrbitChecks"]
+roots = ["Angles", "Axial", "Bernstein", "Box120", "Bridge", "Collar", "CollarDifferential", "CollarEstimates", "CollarGraph", "CollarPlane", "CollarRolle", "CollarScale", "Compact", "Construction", "CornerEval", "Cover", "Cubic", "Domain", "Endpoint", "Exact164", "Example120", "FivePairs", "Geometry", "Jet", "JetBound", "JetDimension", "JetExpansion", "KZero", "LoadControls", "LocalLength", "LocalProducts", "Multiplicity", "NearOpposition", "Neighborhood", "OrbitChecks", "Ordinary", "OrdinaryPlan", "Packed", "PackedBox", "PackedTensor", "PlanData", "PlanReader", "PointCount", "Presentation", "Realization", "Rescaled", "Results", "Sharpness", "Slope", "Symmetric", "Threshold"]

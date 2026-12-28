@@ -3,6 +3,14 @@ module
 public import FivePairs
 public import Compact
 public import Construction
+public import NearOpposition
+public import Box120
+public import Threshold
+public import Exact164
+public import Rescaled
+public import Results
+public import PackedBox
+public import LoadControls
 
 @[expose] public section
 
@@ -32,5 +40,33 @@ theorem five_of_certificates (a b c d e f g h i : ℝ)
 #print axioms FivePairs.Rescaling.five_of_rescaled
 #print axioms FivePairs.Construction.initial_contact
 #print axioms FivePairs.Construction.endpoint_unique
+
+#print axioms FivePairs.Domain.nine_points
+#print axioms FivePairs.Exact164.simulation
+#print axioms FivePairs.Threshold.geometric_maximum
+#print axioms FivePairs.Symmetric.five
+#print axioms FivePairs.Symmetric.endpoint_length
+#print axioms FivePairs.Endpoint.complex_multiplicity
+#print axioms FivePairs.Box120.five
+#print axioms FivePairs.Cover.ordinary_count
+#print axioms FivePairs.Cover.corner_count
+#print axioms FivePairs.Rescaled.test
+#print axioms FivePairs.NearOpposition.three_points
+#print axioms FivePairs.NearOpposition.three_lengths
+#check FivePairs.NearOpposition.five_of_signs
+#print axioms FivePairs.NearOpposition.five_of_signs
+
+#print axioms FivePairs.Geometry.five_at_angle
+#print axioms FivePairs.PackedBox.five
+#print axioms FivePairs.Ordinary.verified
+#print axioms FivePairs.CornerEval.corner3_verified
+#print axioms FivePairs.CornerEval.corner7_verified
+#print axioms FivePairs.CornerEval.opposite_slope
+#print axioms FivePairs.Bernstein.load_poly
+#print axioms FivePairs.Results.three_maximum
+#print axioms FivePairs.Results.small_ratio
+#print axioms FivePairs.Results.outstanding
+#check FivePairs.Results.five_if_remaining
+#print axioms FivePairs.Results.five_if_remaining
 
 end FivePairs
