@@ -17,13 +17,15 @@ public import PackedAxis
 public import FastInputs
 public import CheckSlopes
 public import Checker
+public import FullPlan
 
 @[expose] public section
 
 /-!
 Combine the chart calculation of §4 with the root bound of §2.
-The sign test is a hypothesis for each fixed projection. The external
-verification programs are not called or trusted as Lean proof steps.
+The first lemmas take sign tests as hypotheses. Upper and FullPlan
+supply closed theorems for all obtuse configurations. The external
+verification programs are never trusted as Lean proof steps.
 -/
 
 namespace FivePairs
@@ -95,5 +97,30 @@ theorem five_of_certificates (a b c d e f g h i : ℝ)
 #print axioms FivePairs.Checker.five_of_execution
 #check FivePairs.CornerTables.five_if_remaining
 #print axioms FivePairs.CornerTables.five_if_remaining
+
+#print FivePairs.StationaryLength.ConjectureObtuse
+#check FivePairs.original_checks
+#check FivePairs.goel_obtuse
+#check FivePairs.goel_obtuse_full_plan
+#print axioms FivePairs.goel_obtuse
+#print axioms FivePairs.obtuse_positive
+#check FivePairs.sharp164
+#print axioms FivePairs.sharp164
+#print axioms FivePairs.goel_obtuse_full_plan
+#print axioms FivePairs.original_checks
+#print axioms FivePairs.all_signs
+#print axioms FivePairs.five_full_plan
+#print axioms FivePairs.obtuse_multiplicity
+#print axioms FivePairs.obtuse_pairs
+#print axioms FivePairs.obtuse_five
+#print axioms FivePairs.ChartData.ordinary
+#print axioms FivePairs.Reachable.rescaled
+#print axioms FivePairs.ExtraFaces.complete
+#print axioms FivePairs.ExtraFaces.allCorners
+#print axioms FivePairs.ExtraFaces.count2
+#print axioms FivePairs.ExtraFaces.count6
+#print axioms FivePairs.StationaryLength.of_lengths
+#print axioms FivePairs.StationaryLength.isolated_of_finite
+#print axioms FivePairs.StationaryLength.double_ideal
 
 end FivePairs

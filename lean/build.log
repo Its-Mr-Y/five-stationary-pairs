@@ -1,362 +1,109 @@
 Five stationary pairs | Lean verification
-The general upper bound assumes Ordinary.Remaining and CornerTables.Remaining.
-The executable run recorded in faces.log does not establish Checker.faces = true in the kernel.
 
-Toolchain and Mathlib revision
 Lean (version 4.37.1, x86_64-w64-windows-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
-58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Mathlib 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
 
-$ lake build
-ℹ [5192/5310] Replayed Geometry
-info: Geometry.lean:434:0: 'FivePairs.Geometry.parametrization' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Geometry.lean:435:0: 'FivePairs.Geometry.to_cubics' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Geometry.lean:436:0: 'FivePairs.Geometry.symmetric_stationary' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Geometry.lean:533:0: 'FivePairs.Geometry.corner_faces' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Geometry.lean:534:0: 'FivePairs.Geometry.axis_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5194/5310] Replayed Construction
-info: Construction.lean:200:0: 'FivePairs.Construction.initial_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Construction.lean:201:0: 'FivePairs.Construction.endpoint_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5196/5310] Replayed Sharpness
-info: Sharpness.lean:316:0: 'FivePairs.Construction.jacobian_eq_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Sharpness.lean:317:0: 'FivePairs.Construction.five_simple' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5198/5310] Replayed Realization
-info: Realization.lean:135:0: 'FivePairs.Geometry.five_stationary_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5306/5400] Replayed Angles
-info: Angles.lean:71:0: 'FivePairs.Geometry.five_at_angle' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Angles.lean:72:0: 'FivePairs.Geometry.five_at_164_2' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5308/5400] Replayed Axial
-info: Axial.lean:354:0: 'FivePairs.Axial.three_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Axial.lean:355:0: 'FivePairs.Axial.three_stationary' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5346/5400] Replayed Compact
-info: Compact.lean:168:0: 'FivePairs.Compact.upward_of_charts' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Compact.lean:169:0: 'FivePairs.Compact.Certified.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Compact.lean:170:0: 'FivePairs.Compact.upward_of_certificates' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5348/5400] Replayed Bernstein
-info: Bernstein.lean:169:0: 'FivePairs.Bernstein.exact_split' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Bernstein.lean:170:0: 'FivePairs.Bernstein.side_error' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Bernstein.lean:308:0: 'FivePairs.Bernstein.tensor_split' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Bernstein.lean:309:0: 'FivePairs.Bernstein.tensor_error' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Bernstein.lean:310:0: 'FivePairs.Bernstein.positive_of_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Bernstein.lean:400:0: 'FivePairs.Bernstein.Pass.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Bernstein.lean:482:0: 'FivePairs.Bernstein.checked_upward' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5453/5589] Replayed Presentation
-info: Presentation.lean:135:0: 'FivePairs.Presentation.dimension_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5455/5589] Replayed FivePairs
-info: FivePairs.lean:111:0: 'FivePairs.five_of_quintic' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: FivePairs.lean:181:0: 'FivePairs.Rescaling.five_of_rescaled' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5457/5589] Replayed Cover
-info: Cover.lean:114:0: 'FivePairs.Cover.Plan.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5461/5589] Replayed PlanData
-info: PlanData.lean:58:0: 'FivePairs.Cover.check_ordinary0' does not depend on any axioms
-info: PlanData.lean:59:0: 'FivePairs.Cover.check_corner2' does not depend on any axioms
-info: PlanData.lean:60:0: 'FivePairs.Cover.ordinary_count' does not depend on any axioms
-info: PlanData.lean:61:0: 'FivePairs.Cover.corner_count' does not depend on any axioms
-ℹ [5463/5589] Replayed Exact164
-info: Exact164.lean:57:0: 'FivePairs.Exact164.brackets' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Exact164.lean:105:0: 'FivePairs.Exact164.simulation' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5483/5589] Replayed Collar
-info: Collar.lean:205:0: 'FivePairs.Collar.scalar_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Collar.lean:206:0: 'FivePairs.Collar.fourth_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5485/5589] Replayed CollarScale
-info: CollarScale.lean:140:0: 'FivePairs.Collar.small_estimates' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: CollarScale.lean:141:0: 'FivePairs.Collar.scales' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: CollarScale.lean:142:0: 'FivePairs.Collar.large_estimates' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5487/5589] Replayed CollarPlane
-info: CollarPlane.lean:197:0: 'FivePairs.Collar.cross_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: CollarPlane.lean:198:0: 'FivePairs.Collar.Data.expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: CollarPlane.lean:199:0: 'FivePairs.Collar.fromOrbit_good' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5489/5589] Replayed CollarEstimates
-info: CollarEstimates.lean:167:0: 'FivePairs.Collar.Data.direction' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: CollarEstimates.lean:168:0: 'FivePairs.Collar.Data.positive_direction' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5491/5589] Replayed CollarGraph
-info: CollarGraph.lean:248:0: 'FivePairs.Collar.Data.graph_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5493/5589] Replayed Packed
-info: Packed.lean:101:0: 'FivePairs.Packed.encoded_mid' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Packed.lean:185:0: 'FivePairs.Packed.check_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Packed.lean:268:0: 'FivePairs.Packed.midpoint_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Packed.lean:269:0: 'FivePairs.Packed.signs_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Packed.lean:270:0: 'FivePairs.Packed.ends' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5495/5589] Replayed PackedTensor
-info: PackedTensor.lean:104:0: 'FivePairs.Packed.sign_tensor' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: PackedTensor.lean:105:0: 'FivePairs.Packed.words_split' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: PackedTensor.lean:106:0: 'FivePairs.Packed.test_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: PackedTensor.lean:162:0: 'FivePairs.Packed.verify_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: PackedTensor.lean:163:0: 'FivePairs.Packed.checked_of_verify' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5497/5589] Replayed LoadControls
-info: LoadControls.lean:219:0: 'FivePairs.Bernstein.load_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5499/5589] Replayed PackedAxis
-info: PackedAxis.lean:382:0: 'FivePairs.Packed.Axis.splitWords_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: PackedAxis.lean:383:0: 'FivePairs.Packed.Axis.valid_split' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: PackedAxis.lean:428:0: 'FivePairs.Packed.Axis.checked_of_visit' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5501/5589] Replayed Cubic
-info: Cubic.lean:89:0: 'FivePairs.Cubic.projected' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5503/5589] Replayed PointCount
-info: PointCount.lean:83:0: 'FivePairs.Cubic.points_le' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5505/5589] Replayed Slope
-info: Slope.lean:190:0: 'FivePairs.Slope.leading' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Slope.lean:191:0: 'FivePairs.Slope.five_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5507/5589] Replayed Example120
-info: Example120.lean:79:0: 'FivePairs.Example120.five_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Example120.lean:80:0: 'FivePairs.Example120.at_most_five' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5509/5589] Replayed LocalLength
-info: LocalLength.lean:211:0: 'FivePairs.LocalLength.complex_le_real' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5511/5589] Replayed LocalProducts
-info: LocalProducts.lean:240:0: 'FivePairs.Cubic.product_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: LocalProducts.lean:241:0: 'FivePairs.Cubic.generated_product' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: LocalProducts.lean:242:0: 'FivePairs.Cubic.split_product' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5513/5589] Replayed Multiplicity
-info: Multiplicity.lean:108:0: 'FivePairs.LocalLength.stabilizes' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Multiplicity.lean:109:0: 'FivePairs.LocalLength.five' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5515/5589] Replayed Neighborhood
-info: Neighborhood.lean:129:0: 'FivePairs.Neighborhood.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Neighborhood.lean:130:0: 'FivePairs.Neighborhood.stable' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Neighborhood.lean:199:0: 'FivePairs.Neighborhood.Q_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Neighborhood.lean:244:0: 'FivePairs.Neighborhood.neighborhood_test' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Neighborhood.lean:245:0: 'FivePairs.Neighborhood.neighborhood_count' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Neighborhood.lean:267:0: 'FivePairs.Neighborhood.neighborhood_length' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5517/5589] Replayed Box120
-info: Box120.lean:334:0: 'FivePairs.Box120.certified' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Box120.lean:335:0: 'FivePairs.Box120.five' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5519/5589] Replayed Domain
-info: Domain.lean:194:0: 'FivePairs.Domain.for_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5521/5589] Replayed Bridge
-info: Bridge.lean:105:0: 'FivePairs.Domain.nine_points' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Bridge.lean:106:0: 'FivePairs.Domain.five_of_checks' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5523/5589] Replayed Nonzero
-info: Nonzero.lean:252:0: 'FivePairs.Nonzero.coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Nonzero.lean:253:0: 'FivePairs.Nonzero.coefficients_of_numerator' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Nonzero.lean:299:0: 'FivePairs.Nonzero.map_numerator' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5525/5589] Replayed Expanded
-info: Expanded.lean:171:0: 'FivePairs.Expanded.coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5527/5589] Replayed Rescaled
-info: Rescaled.lean:449:0: 'FivePairs.Rescaled.test' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5529/5589] Replayed KZero
-info: KZero.lean:180:0: 'FivePairs.CornerEval.coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5531/5589] Replayed Ordinary
-info: Ordinary.lean:248:0: 'FivePairs.Ordinary.small' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Ordinary.lean:249:0: 'FivePairs.Ordinary.region' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5533/5589] Replayed OrdinaryPlan
-info: OrdinaryPlan.lean:125:0: 'FivePairs.Ordinary.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: OrdinaryPlan.lean:126:0: 'FivePairs.Ordinary.restore' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: OrdinaryPlan.lean:127:0: 'FivePairs.Ordinary.outstanding' does not depend on any axioms
-ℹ [5535/5589] Replayed CornerEval
-info: CornerEval.lean:331:0: 'FivePairs.CornerEval.corner3_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: CornerEval.lean:332:0: 'FivePairs.CornerEval.corner7_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5537/5589] Replayed FaceInputs
-info: FaceInputs.lean:219:0: 'FivePairs.FaceInputs.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: FaceInputs.lean:220:0: 'FivePairs.FaceInputs.test_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5539/5589] Replayed Endpoint
-info: Endpoint.lean:257:0: 'FivePairs.Endpoint.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Endpoint.lean:258:0: 'FivePairs.Endpoint.universal' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Endpoint.lean:259:0: 'FivePairs.Endpoint.length_five' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Endpoint.lean:368:0: 'FivePairs.Endpoint.complex_multiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5541/5589] Replayed Symmetric
-info: Symmetric.lean:274:0: 'FivePairs.Symmetric.five' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Symmetric.lean:313:0: 'FivePairs.Symmetric.endpoint_length' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5543/5589] Replayed Threshold
-info: Threshold.lean:245:0: 'FivePairs.Threshold.three' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Threshold.lean:405:0: 'FivePairs.Threshold.family_three' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Threshold.lean:406:0: 'FivePairs.Threshold.threshold_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Threshold.lean:407:0: 'FivePairs.Threshold.attains_three' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Threshold.lean:446:0: 'FivePairs.Threshold.geometric_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5545/5589] Replayed Jet
-info: Jet.lean:93:0: 'FivePairs.Jet.jet' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5547/5589] Replayed JetExpansion
-info: JetExpansion.lean:120:0: 'FivePairs.Jet.jet_order' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5549/5589] Replayed JetDimension
-info: JetDimension.lean:68:0: 'FivePairs.LocalLength.length_le' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5551/5589] Replayed JetBound
-info: JetBound.lean:129:0: 'FivePairs.Jet.of_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: JetBound.lean:130:0: 'FivePairs.Jet.axis_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5553/5589] Replayed CollarDifferential
-info: CollarDifferential.lean:258:0: 'FivePairs.Collar.Data.Graph.first' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: CollarDifferential.lean:259:0: 'FivePairs.Collar.Data.Graph.second' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: CollarDifferential.lean:260:0: 'FivePairs.Collar.Data.Graph.third' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: CollarDifferential.lean:261:0: 'FivePairs.Collar.Data.Graph.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5555/5589] Replayed CollarRolle
-info: CollarRolle.lean:138:0: 'FivePairs.Collar.Data.order_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5557/5589] Replayed NearOpposition
-info: NearOpposition.lean:77:0: 'FivePairs.NearOpposition.axis' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: NearOpposition.lean:78:0: 'FivePairs.NearOpposition.three_lengths' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: NearOpposition.lean:79:0: 'FivePairs.NearOpposition.three_points' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: NearOpposition.lean:80:0: 'FivePairs.NearOpposition.five_of_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5559/5589] Replayed Results
-info: Results.lean:83:0: 'FivePairs.Results.three_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Results.lean:84:0: 'FivePairs.Results.small_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Results.lean:85:0: 'FivePairs.Results.outstanding' does not depend on any axioms
-info: Results.lean:86:0: FivePairs.Results.five_if_remaining (ordinary : Ordinary.Remaining) (corner : OtherFaces) :
-  AllLengths 5 ∧ GeometricBound 5
-info: Results.lean:87:0: 'FivePairs.Results.five_if_remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5561/5589] Replayed Scan
-info: Scan.lean:87:0: 'FivePairs.Scan.size_zero' does not depend on any axioms
-info: Scan.lean:88:0: 'FivePairs.Scan.size_nonzero' does not depend on any axioms
-ℹ [5563/5589] Replayed PackedBox
-info: PackedBox.lean:42:0: 'FivePairs.PackedBox.positive_chart' depends on axioms: [propext, Classical.choice]
-info: PackedBox.lean:43:0: 'FivePairs.PackedBox.negative_chart' depends on axioms: [propext, Classical.choice]
-info: PackedBox.lean:122:0: 'FivePairs.PackedBox.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: PackedBox.lean:169:0: 'FivePairs.PackedBox.five' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5565/5589] Replayed Rows
-info: Rows.lean:83:0: 'FivePairs.Rows.Table.test' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Rows.lean:139:0: 'FivePairs.Rows.Bank.atLeaves' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Rows.lean:160:0: 'FivePairs.Rows.Bank.cornerChecks' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5567/5589] Replayed TableTwo
-info: TableTwo.lean:253:0: 'FivePairs.Rows.Two.correct' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5570/5589] Replayed ZeroFaces
-info: ZeroFaces.lean:32:0: 'FivePairs.Scan.faces' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: ZeroFaces.lean:33:0: FivePairs.Scan.five_if_remaining (ordinary : Ordinary.Remaining) (corner : Nonzero) : AllLengths 5 ∧ GeometricBound 5
-info: ZeroFaces.lean:34:0: 'FivePairs.Scan.five_if_remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5572/5589] Replayed FastInputs
-info: FastInputs.lean:108:0: 'FivePairs.FastInputs.check_eq' depends on axioms: [propext, Quot.sound]
-info: FastInputs.lean:146:0: 'FivePairs.FastInputs.tree_eq' depends on axioms: [propext, Quot.sound]
-ℹ [5573/5589] Replayed TableOne
-info: TableOne.lean:253:0: 'FivePairs.Rows.One.correct' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5575/5589] Replayed TableHalf
-info: TableHalf.lean:253:0: 'FivePairs.Rows.Half.correct' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5578/5589] Replayed CornerTables
-info: CornerTables.lean:88:0: 'FivePairs.CornerTables.valid' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: CornerTables.lean:89:0: 'FivePairs.CornerTables.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: CornerTables.lean:90:0: 'FivePairs.CornerTables.outstanding' does not depend on any axioms
-ℹ [5581/5589] Replayed CheckSlopes
-info: CheckSlopes.lean:97:0: 'FivePairs.CornerTables.corner' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: CheckSlopes.lean:98:0: FivePairs.CornerTables.five_if_remaining (ordinary : Ordinary.Remaining) (rescaled : Remaining) :
-  AllLengths 5 ∧ GeometricBound 5
-info: CheckSlopes.lean:99:0: 'FivePairs.CornerTables.five_if_remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5583/5589] Built Cleared (24s)
-info: Cleared.lean:267:0: 'FivePairs.Clear.identity' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5585/5589] Built Checker (2.6s)
-info: Checker.lean:90:0: 'FivePairs.Checker.test' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Checker.lean:91:0: 'FivePairs.Checker.corners' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Checker.lean:92:0: 'FivePairs.Checker.Certified.sign' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5587/5589] Built OrbitChecks (2.5s)
-info: OrbitChecks.lean:43:0: 'FivePairs.five_of_quintic' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: OrbitChecks.lean:44:0: 'FivePairs.five_of_charts' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: OrbitChecks.lean:45:0: 'FivePairs.five_of_certificates' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: OrbitChecks.lean:46:0: 'FivePairs.Rescaling.five_of_rescaled' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: OrbitChecks.lean:47:0: 'FivePairs.Construction.initial_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: OrbitChecks.lean:48:0: 'FivePairs.Construction.endpoint_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: OrbitChecks.lean:50:0: 'FivePairs.Domain.nine_points' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: OrbitChecks.lean:51:0: 'FivePairs.Exact164.simulation' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: OrbitChecks.lean:52:0: 'FivePairs.Threshold.geometric_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: OrbitChecks.lean:53:0: 'FivePairs.Symmetric.five' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: OrbitChecks.lean:54:0: 'FivePairs.Symmetric.endpoint_length' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: OrbitChecks.lean:55:0: 'FivePairs.Endpoint.complex_multiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: OrbitChecks.lean:56:0: 'FivePairs.Box120.five' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: OrbitChecks.lean:57:0: 'FivePairs.Cover.ordinary_count' does not depend on any axioms
-info: OrbitChecks.lean:58:0: 'FivePairs.Cover.corner_count' does not depend on any axioms
-info: OrbitChecks.lean:59:0: 'FivePairs.Rescaled.test' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: OrbitChecks.lean:60:0: 'FivePairs.NearOpposition.three_points' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: OrbitChecks.lean:61:0: 'FivePairs.NearOpposition.three_lengths' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: OrbitChecks.lean:62:0: FivePairs.NearOpposition.five_of_signs (ordinary : Domain.NormalChecks) (rescaled : Domain.CornerChecks) :
-  Domain.AllLengths 5 ∧ Domain.GeometricBound 5
-info: OrbitChecks.lean:63:0: 'FivePairs.NearOpposition.five_of_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: OrbitChecks.lean:65:0: 'FivePairs.Geometry.five_at_angle' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: OrbitChecks.lean:66:0: 'FivePairs.PackedBox.five' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: OrbitChecks.lean:67:0: 'FivePairs.Ordinary.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: OrbitChecks.lean:68:0: 'FivePairs.CornerEval.corner3_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: OrbitChecks.lean:69:0: 'FivePairs.CornerEval.corner7_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: OrbitChecks.lean:70:0: 'FivePairs.CornerEval.opposite_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: OrbitChecks.lean:71:0: 'FivePairs.Bernstein.load_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: OrbitChecks.lean:72:0: 'FivePairs.Results.three_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: OrbitChecks.lean:73:0: 'FivePairs.Results.small_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: OrbitChecks.lean:74:0: 'FivePairs.Results.outstanding' does not depend on any axioms
-info: OrbitChecks.lean:75:0: FivePairs.Results.five_if_remaining (ordinary : Ordinary.Remaining) (corner : Results.OtherFaces) :
-  Domain.AllLengths 5 ∧ Domain.GeometricBound 5
-info: OrbitChecks.lean:76:0: 'FivePairs.Results.five_if_remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: OrbitChecks.lean:78:0: 'FivePairs.Nonzero.coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: OrbitChecks.lean:79:0: 'FivePairs.FaceInputs.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: OrbitChecks.lean:80:0: 'FivePairs.Scan.size_nonzero' does not depend on any axioms
-info: OrbitChecks.lean:81:0: 'FivePairs.Scan.faces' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: OrbitChecks.lean:82:0: FivePairs.Scan.five_if_remaining (ordinary : Ordinary.Remaining) (corner : Scan.Nonzero) :
-  Domain.AllLengths 5 ∧ Domain.GeometricBound 5
-info: OrbitChecks.lean:83:0: 'FivePairs.Scan.five_if_remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: OrbitChecks.lean:85:0: 'FivePairs.Expanded.coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: OrbitChecks.lean:86:0: 'FivePairs.Packed.Axis.checked_of_visit' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: OrbitChecks.lean:87:0: 'FivePairs.FastInputs.tree_eq' depends on axioms: [propext, Quot.sound]
-info: OrbitChecks.lean:88:0: 'FivePairs.CornerTables.valid' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: OrbitChecks.lean:89:0: 'FivePairs.CornerTables.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: OrbitChecks.lean:90:0: 'FivePairs.CornerTables.outstanding' does not depend on any axioms
-info: OrbitChecks.lean:91:0: 'FivePairs.Clear.identity' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: OrbitChecks.lean:92:0: 'FivePairs.Checker.test' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: OrbitChecks.lean:93:0: 'FivePairs.Checker.corners' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: OrbitChecks.lean:94:0: FivePairs.Checker.five_of_execution (ordinary : Ordinary.Remaining) (passed : Checker.faces = true) :
-  Domain.AllLengths 5 ∧ Domain.GeometricBound 5
-info: OrbitChecks.lean:95:0: 'FivePairs.Checker.five_of_execution' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: OrbitChecks.lean:96:0: FivePairs.CornerTables.five_if_remaining (ordinary : Ordinary.Remaining) (rescaled : CornerTables.Remaining) :
-  Domain.AllLengths 5 ∧ Domain.GeometricBound 5
-info: OrbitChecks.lean:97:0: 'FivePairs.CornerTables.five_if_remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
-Build completed successfully (5589 jobs).
+Method
+The local build reused the pinned dependency cache and the previously
+built base modules. The new declarations were compiled with Lean from
+source, in dependency order and in batches. These are selected command
+outputs from that build. A clean source replay is documented in README.md.
+The theorem statements, proofs and axiom audit are in the Lean sources.
 
-$ lake env lean OrbitChecks.lean
-'FivePairs.five_of_quintic' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FivePairs.five_of_charts' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FivePairs.five_of_certificates' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FivePairs.Rescaling.five_of_rescaled' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FivePairs.Construction.initial_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FivePairs.Construction.endpoint_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FivePairs.Domain.nine_points' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FivePairs.Exact164.simulation' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FivePairs.Threshold.geometric_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FivePairs.Symmetric.five' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FivePairs.Symmetric.endpoint_length' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FivePairs.Endpoint.complex_multiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FivePairs.Box120.five' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FivePairs.Cover.ordinary_count' does not depend on any axioms
-'FivePairs.Cover.corner_count' does not depend on any axioms
-'FivePairs.Rescaled.test' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FivePairs.NearOpposition.three_points' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FivePairs.NearOpposition.three_lengths' depends on axioms: [propext, Classical.choice, Quot.sound]
-FivePairs.NearOpposition.five_of_signs (ordinary : Domain.NormalChecks) (rescaled : Domain.CornerChecks) :
-  Domain.AllLengths 5 ∧ Domain.GeometricBound 5
-'FivePairs.NearOpposition.five_of_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FivePairs.Geometry.five_at_angle' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FivePairs.PackedBox.five' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FivePairs.Ordinary.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FivePairs.CornerEval.corner3_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FivePairs.CornerEval.corner7_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FivePairs.CornerEval.opposite_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FivePairs.Bernstein.load_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FivePairs.Results.three_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FivePairs.Results.small_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FivePairs.Results.outstanding' does not depend on any axioms
-FivePairs.Results.five_if_remaining (ordinary : Ordinary.Remaining) (corner : Results.OtherFaces) :
-  Domain.AllLengths 5 ∧ Domain.GeometricBound 5
-'FivePairs.Results.five_if_remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FivePairs.Nonzero.coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FivePairs.FaceInputs.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FivePairs.Scan.size_nonzero' does not depend on any axioms
-'FivePairs.Scan.faces' depends on axioms: [propext, Classical.choice, Quot.sound]
-FivePairs.Scan.five_if_remaining (ordinary : Ordinary.Remaining) (corner : Scan.Nonzero) :
-  Domain.AllLengths 5 ∧ Domain.GeometricBound 5
-'FivePairs.Scan.five_if_remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FivePairs.Expanded.coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FivePairs.Packed.Axis.checked_of_visit' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FivePairs.FastInputs.tree_eq' depends on axioms: [propext, Quot.sound]
-'FivePairs.CornerTables.valid' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FivePairs.CornerTables.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FivePairs.CornerTables.outstanding' does not depend on any axioms
-'FivePairs.Clear.identity' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FivePairs.Checker.test' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FivePairs.Checker.corners' depends on axioms: [propext, Classical.choice, Quot.sound]
-FivePairs.Checker.five_of_execution (ordinary : Ordinary.Remaining) (passed : Checker.faces = true) :
-  Domain.AllLengths 5 ∧ Domain.GeometricBound 5
-'FivePairs.Checker.five_of_execution' depends on axioms: [propext, Classical.choice, Quot.sound]
-FivePairs.CornerTables.five_if_remaining (ordinary : Ordinary.Remaining) (rescaled : CornerTables.Remaining) :
-  Domain.AllLengths 5 ∧ Domain.GeometricBound 5
-'FivePairs.CornerTables.five_if_remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
+Numerical modules
+457 successful compiler results in batches.tsv, including branch joins.
+Each ordinary leaf requires the two compact signs. Rows for the two
+signs refer to the same 10,040 leaves. The 1,192 checks on the other
+faces are in addition to 283 already proved in the earlier version.
 
-$ lake env lean Audit.lean
-Checked 1510 FivePairs theorem declarations including generated lemmas. All axioms are in [propext,
+Ordinary leaves                          10,040
+Rescaled leaves                          17,954
+Previously proved                           286
+Previously open                          27,708
+Remaining                                     0
+
+Selected output of lean -j1 -o <module>.olean <module>.lean
+
+OrdinaryAll.lean    exit 0    5.9 s
+'FivePairs.ChartData.ordinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Upper.lean    exit 0    6.6 s
+FivePairs.sharp164 :
+  ∃ p q h,
+    Geometry.Obtuse p q ∧
+      Real.arccos (Geometry.dot p.u q.u) = 164.2 * Real.pi / 180 ∧
+        0 < h ∧
+          h ^ 2 = 0.6494095520738123 ∧
+            ∃ inst, Fintype.card (StationaryLength.Pairs p q 1 h) = 5 ∧ StationaryLength.M p q 1 h = 5
+'FivePairs.sharp164' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FivePairs.obtuse_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+@[expose] def FivePairs.StationaryLength.ConjectureObtuse : Prop :=
+∀ (p q : Geometry.Frame),
+  Geometry.Obtuse p q →
+    ∀ (s t : ℝ),
+      0 < s →
+        0 < t →
+          ∃ inst,
+            (∀ (z : StationaryLength.Pairs p q s t),
+                StationaryLength.Isolated p q s t (↑z).1 (↑z).2 ∧
+                  Module.Finite ℂ (StationaryLength.Local p q s t (↑z).1 (↑z).2)) ∧
+              StationaryLength.M p q s t ≤ 5
+FivePairs.goel_obtuse : StationaryLength.ConjectureObtuse
+'FivePairs.goel_obtuse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FivePairs.obtuse_multiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+FivePairs.obtuse_five : AllLengths 5 ∧ GeometricBound 5
+'FivePairs.obtuse_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FivePairs.obtuse_lengths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FivePairs.obtuse_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ExtraF2.lean    exit 0    5.17 s
+'FivePairs.ExtraFaces.face2' depends on axioms: [propext, Classical.choice]
+
+ExtraAll.lean    exit 0    3.06 s
+'FivePairs.ExtraFaces.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FivePairs.ExtraFaces.allCorners' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FullPlan.lean    exit 0    3.12 s
+'FivePairs.original_count' does not depend on any axioms
+FivePairs.original_checks : Ordinary.Remaining ∧ CornerTables.Remaining
+'FivePairs.original_checks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FivePairs.all_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FivePairs.five_full_plan' depends on axioms: [propext, Classical.choice, Quot.sound]
+FivePairs.goel_obtuse_full_plan : StationaryLength.ConjectureObtuse
+'FivePairs.goel_obtuse_full_plan' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+OrbitChecks.lean    exit 0    3.49 s
+'FivePairs.goel_obtuse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FivePairs.sharp164' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FivePairs.goel_obtuse_full_plan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FivePairs.original_checks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FivePairs.all_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Audit.lean    exit 0    5.2 s
+Checked 2998 FivePairs theorem declarations including generated lemmas. All axioms are in [propext,
  Classical.choice,
  Quot.sound].
 
-$ lake env leanchecker -v Results Exact164 Threshold NearOpposition
-replaying NearOpposition
-replaying Threshold
-replaying Exact164
-replaying Results
+Recheck in the pinned Lake environment
+$ lake env lean Audit.lean
+Checked 2998 FivePairs theorem declarations including generated lemmas. All axioms are in [propext,
+ Classical.choice,
+ Quot.sound].
 Exit code 0
 
-$ lake env leanchecker -v Checker CornerTables
-replaying CornerTables
-replaying Checker
+Additional kernel replays
+These reload the imports and recheck declarations of the listed
+modules only, using Lean's own kernel. See README.md for a source build.
+
+$ leanchecker -v Upper OrdinaryAll RescaledAll GermSharp
+replaying GermSharp
+replaying RescaledAll
+replaying OrdinaryAll
+replaying Upper
+Exit code 0
+
+$ leanchecker -v FullPlan ExtraAll OrbitChecks
+replaying OrbitChecks
+replaying ExtraAll
+replaying FullPlan
 Exit code 0

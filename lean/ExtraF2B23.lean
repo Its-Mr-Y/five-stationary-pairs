@@ -1,0 +1,163 @@
+module
+
+public import ExtraFaces
+
+@[expose] public section
+namespace FivePairs.ExtraFaces
+open Cover
+set_option maxRecDepth 32768
+set_option maxHeartbeats 40000000
+set_option Elab.async false
+
+private def uExtraF2B23X := ((Job.root corner2).follow [false, false, true, true, true, true, false, true, false, true])
+private def uExtraF2B23X0 := uExtraF2B23X.child false
+private def uExtraF2B23X00 := uExtraF2B23X0.child false
+private def uExtraF2B23X000 := uExtraF2B23X00.child false
+private def uExtraF2B23X0000 := uExtraF2B23X000.child false
+private theorem pExtraF2B23X0000 : Done test (-1) uExtraF2B23X0000 := ⟨by decide +kernel⟩
+private def uExtraF2B23X0001 := uExtraF2B23X000.child true
+private theorem pExtraF2B23X0001 : Done test (-1) uExtraF2B23X0001 := ⟨by decide +kernel⟩
+private theorem pExtraF2B23X000 : Done test (-1) uExtraF2B23X000 :=
+  Done.join (x := uExtraF2B23X000) (by decide +kernel) pExtraF2B23X0000 pExtraF2B23X0001
+private def uExtraF2B23X001 := uExtraF2B23X00.child true
+private theorem pExtraF2B23X001 : Done test (-1) uExtraF2B23X001 := ⟨by decide +kernel⟩
+private theorem pExtraF2B23X00 : Done test (-1) uExtraF2B23X00 :=
+  Done.join (x := uExtraF2B23X00) (by decide +kernel) pExtraF2B23X000 pExtraF2B23X001
+private def uExtraF2B23X01 := uExtraF2B23X0.child true
+private def uExtraF2B23X010 := uExtraF2B23X01.child false
+private def uExtraF2B23X0100 := uExtraF2B23X010.child false
+private def uExtraF2B23X01000 := uExtraF2B23X0100.child false
+private theorem pExtraF2B23X01000 : Done test (-1) uExtraF2B23X01000 := ⟨by decide +kernel⟩
+private def uExtraF2B23X01001 := uExtraF2B23X0100.child true
+private theorem pExtraF2B23X01001 : Done test (-1) uExtraF2B23X01001 := ⟨by decide +kernel⟩
+private theorem pExtraF2B23X0100 : Done test (-1) uExtraF2B23X0100 :=
+  Done.join (x := uExtraF2B23X0100) (by decide +kernel) pExtraF2B23X01000 pExtraF2B23X01001
+private def uExtraF2B23X0101 := uExtraF2B23X010.child true
+private def uExtraF2B23X01010 := uExtraF2B23X0101.child false
+private theorem pExtraF2B23X01010 : Done test (-1) uExtraF2B23X01010 := ⟨by decide +kernel⟩
+private def uExtraF2B23X01011 := uExtraF2B23X0101.child true
+private theorem pExtraF2B23X01011 : Done test (-1) uExtraF2B23X01011 := ⟨by decide +kernel⟩
+private theorem pExtraF2B23X0101 : Done test (-1) uExtraF2B23X0101 :=
+  Done.join (x := uExtraF2B23X0101) (by decide +kernel) pExtraF2B23X01010 pExtraF2B23X01011
+private theorem pExtraF2B23X010 : Done test (-1) uExtraF2B23X010 :=
+  Done.join (x := uExtraF2B23X010) (by decide +kernel) pExtraF2B23X0100 pExtraF2B23X0101
+private def uExtraF2B23X011 := uExtraF2B23X01.child true
+private def uExtraF2B23X0110 := uExtraF2B23X011.child false
+private def uExtraF2B23X01100 := uExtraF2B23X0110.child false
+private def uExtraF2B23X011000 := uExtraF2B23X01100.child false
+private theorem pExtraF2B23X011000 : Done test (-1) uExtraF2B23X011000 := ⟨by decide +kernel⟩
+private def uExtraF2B23X011001 := uExtraF2B23X01100.child true
+private theorem pExtraF2B23X011001 : Done test (-1) uExtraF2B23X011001 := ⟨by decide +kernel⟩
+private theorem pExtraF2B23X01100 : Done test (-1) uExtraF2B23X01100 :=
+  Done.join (x := uExtraF2B23X01100) (by decide +kernel) pExtraF2B23X011000 pExtraF2B23X011001
+private def uExtraF2B23X01101 := uExtraF2B23X0110.child true
+private def uExtraF2B23X011010 := uExtraF2B23X01101.child false
+private theorem pExtraF2B23X011010 : Done test (-1) uExtraF2B23X011010 := ⟨by decide +kernel⟩
+private def uExtraF2B23X011011 := uExtraF2B23X01101.child true
+private theorem pExtraF2B23X011011 : Done test (-1) uExtraF2B23X011011 := ⟨by decide +kernel⟩
+private theorem pExtraF2B23X01101 : Done test (-1) uExtraF2B23X01101 :=
+  Done.join (x := uExtraF2B23X01101) (by decide +kernel) pExtraF2B23X011010 pExtraF2B23X011011
+private theorem pExtraF2B23X0110 : Done test (-1) uExtraF2B23X0110 :=
+  Done.join (x := uExtraF2B23X0110) (by decide +kernel) pExtraF2B23X01100 pExtraF2B23X01101
+private def uExtraF2B23X0111 := uExtraF2B23X011.child true
+private def uExtraF2B23X01110 := uExtraF2B23X0111.child false
+private def uExtraF2B23X011100 := uExtraF2B23X01110.child false
+private theorem pExtraF2B23X011100 : Done test (-1) uExtraF2B23X011100 := ⟨by decide +kernel⟩
+private def uExtraF2B23X011101 := uExtraF2B23X01110.child true
+private theorem pExtraF2B23X011101 : Done test (-1) uExtraF2B23X011101 := ⟨by decide +kernel⟩
+private theorem pExtraF2B23X01110 : Done test (-1) uExtraF2B23X01110 :=
+  Done.join (x := uExtraF2B23X01110) (by decide +kernel) pExtraF2B23X011100 pExtraF2B23X011101
+private def uExtraF2B23X01111 := uExtraF2B23X0111.child true
+private theorem pExtraF2B23X01111 : Done test (-1) uExtraF2B23X01111 := ⟨by decide +kernel⟩
+private theorem pExtraF2B23X0111 : Done test (-1) uExtraF2B23X0111 :=
+  Done.join (x := uExtraF2B23X0111) (by decide +kernel) pExtraF2B23X01110 pExtraF2B23X01111
+private theorem pExtraF2B23X011 : Done test (-1) uExtraF2B23X011 :=
+  Done.join (x := uExtraF2B23X011) (by decide +kernel) pExtraF2B23X0110 pExtraF2B23X0111
+private theorem pExtraF2B23X01 : Done test (-1) uExtraF2B23X01 :=
+  Done.join (x := uExtraF2B23X01) (by decide +kernel) pExtraF2B23X010 pExtraF2B23X011
+private theorem pExtraF2B23X0 : Done test (-1) uExtraF2B23X0 :=
+  Done.join (x := uExtraF2B23X0) (by decide +kernel) pExtraF2B23X00 pExtraF2B23X01
+private def uExtraF2B23X1 := uExtraF2B23X.child true
+private def uExtraF2B23X10 := uExtraF2B23X1.child false
+private def uExtraF2B23X100 := uExtraF2B23X10.child false
+private def uExtraF2B23X1000 := uExtraF2B23X100.child false
+private def uExtraF2B23X10000 := uExtraF2B23X1000.child false
+private theorem pExtraF2B23X10000 : Done test (-1) uExtraF2B23X10000 := ⟨by decide +kernel⟩
+private def uExtraF2B23X10001 := uExtraF2B23X1000.child true
+private theorem pExtraF2B23X10001 : Done test (-1) uExtraF2B23X10001 := ⟨by decide +kernel⟩
+private theorem pExtraF2B23X1000 : Done test (-1) uExtraF2B23X1000 :=
+  Done.join (x := uExtraF2B23X1000) (by decide +kernel) pExtraF2B23X10000 pExtraF2B23X10001
+private def uExtraF2B23X1001 := uExtraF2B23X100.child true
+private def uExtraF2B23X10010 := uExtraF2B23X1001.child false
+private theorem pExtraF2B23X10010 : Done test (-1) uExtraF2B23X10010 := ⟨by decide +kernel⟩
+private def uExtraF2B23X10011 := uExtraF2B23X1001.child true
+private theorem pExtraF2B23X10011 : Done test (-1) uExtraF2B23X10011 := ⟨by decide +kernel⟩
+private theorem pExtraF2B23X1001 : Done test (-1) uExtraF2B23X1001 :=
+  Done.join (x := uExtraF2B23X1001) (by decide +kernel) pExtraF2B23X10010 pExtraF2B23X10011
+private theorem pExtraF2B23X100 : Done test (-1) uExtraF2B23X100 :=
+  Done.join (x := uExtraF2B23X100) (by decide +kernel) pExtraF2B23X1000 pExtraF2B23X1001
+private def uExtraF2B23X101 := uExtraF2B23X10.child true
+private def uExtraF2B23X1010 := uExtraF2B23X101.child false
+private theorem pExtraF2B23X1010 : Done test (-1) uExtraF2B23X1010 := ⟨by decide +kernel⟩
+private def uExtraF2B23X1011 := uExtraF2B23X101.child true
+private theorem pExtraF2B23X1011 : Done test (-1) uExtraF2B23X1011 := ⟨by decide +kernel⟩
+private theorem pExtraF2B23X101 : Done test (-1) uExtraF2B23X101 :=
+  Done.join (x := uExtraF2B23X101) (by decide +kernel) pExtraF2B23X1010 pExtraF2B23X1011
+private theorem pExtraF2B23X10 : Done test (-1) uExtraF2B23X10 :=
+  Done.join (x := uExtraF2B23X10) (by decide +kernel) pExtraF2B23X100 pExtraF2B23X101
+private def uExtraF2B23X11 := uExtraF2B23X1.child true
+private def uExtraF2B23X110 := uExtraF2B23X11.child false
+private def uExtraF2B23X1100 := uExtraF2B23X110.child false
+private def uExtraF2B23X11000 := uExtraF2B23X1100.child false
+private theorem pExtraF2B23X11000 : Done test (-1) uExtraF2B23X11000 := ⟨by decide +kernel⟩
+private def uExtraF2B23X11001 := uExtraF2B23X1100.child true
+private theorem pExtraF2B23X11001 : Done test (-1) uExtraF2B23X11001 := ⟨by decide +kernel⟩
+private theorem pExtraF2B23X1100 : Done test (-1) uExtraF2B23X1100 :=
+  Done.join (x := uExtraF2B23X1100) (by decide +kernel) pExtraF2B23X11000 pExtraF2B23X11001
+private def uExtraF2B23X1101 := uExtraF2B23X110.child true
+private def uExtraF2B23X11010 := uExtraF2B23X1101.child false
+private theorem pExtraF2B23X11010 : Done test (-1) uExtraF2B23X11010 := ⟨by decide +kernel⟩
+private def uExtraF2B23X11011 := uExtraF2B23X1101.child true
+private theorem pExtraF2B23X11011 : Done test (-1) uExtraF2B23X11011 := ⟨by decide +kernel⟩
+private theorem pExtraF2B23X1101 : Done test (-1) uExtraF2B23X1101 :=
+  Done.join (x := uExtraF2B23X1101) (by decide +kernel) pExtraF2B23X11010 pExtraF2B23X11011
+private theorem pExtraF2B23X110 : Done test (-1) uExtraF2B23X110 :=
+  Done.join (x := uExtraF2B23X110) (by decide +kernel) pExtraF2B23X1100 pExtraF2B23X1101
+private def uExtraF2B23X111 := uExtraF2B23X11.child true
+private def uExtraF2B23X1110 := uExtraF2B23X111.child false
+private def uExtraF2B23X11100 := uExtraF2B23X1110.child false
+private def uExtraF2B23X111000 := uExtraF2B23X11100.child false
+private theorem pExtraF2B23X111000 : Done test (-1) uExtraF2B23X111000 := ⟨by decide +kernel⟩
+private def uExtraF2B23X111001 := uExtraF2B23X11100.child true
+private theorem pExtraF2B23X111001 : Done test (-1) uExtraF2B23X111001 := ⟨by decide +kernel⟩
+private theorem pExtraF2B23X11100 : Done test (-1) uExtraF2B23X11100 :=
+  Done.join (x := uExtraF2B23X11100) (by decide +kernel) pExtraF2B23X111000 pExtraF2B23X111001
+private def uExtraF2B23X11101 := uExtraF2B23X1110.child true
+private def uExtraF2B23X111010 := uExtraF2B23X11101.child false
+private theorem pExtraF2B23X111010 : Done test (-1) uExtraF2B23X111010 := ⟨by decide +kernel⟩
+private def uExtraF2B23X111011 := uExtraF2B23X11101.child true
+private theorem pExtraF2B23X111011 : Done test (-1) uExtraF2B23X111011 := ⟨by decide +kernel⟩
+private theorem pExtraF2B23X11101 : Done test (-1) uExtraF2B23X11101 :=
+  Done.join (x := uExtraF2B23X11101) (by decide +kernel) pExtraF2B23X111010 pExtraF2B23X111011
+private theorem pExtraF2B23X1110 : Done test (-1) uExtraF2B23X1110 :=
+  Done.join (x := uExtraF2B23X1110) (by decide +kernel) pExtraF2B23X11100 pExtraF2B23X11101
+private def uExtraF2B23X1111 := uExtraF2B23X111.child true
+private def uExtraF2B23X11110 := uExtraF2B23X1111.child false
+private theorem pExtraF2B23X11110 : Done test (-1) uExtraF2B23X11110 := ⟨by decide +kernel⟩
+private def uExtraF2B23X11111 := uExtraF2B23X1111.child true
+private theorem pExtraF2B23X11111 : Done test (-1) uExtraF2B23X11111 := ⟨by decide +kernel⟩
+private theorem pExtraF2B23X1111 : Done test (-1) uExtraF2B23X1111 :=
+  Done.join (x := uExtraF2B23X1111) (by decide +kernel) pExtraF2B23X11110 pExtraF2B23X11111
+private theorem pExtraF2B23X111 : Done test (-1) uExtraF2B23X111 :=
+  Done.join (x := uExtraF2B23X111) (by decide +kernel) pExtraF2B23X1110 pExtraF2B23X1111
+private theorem pExtraF2B23X11 : Done test (-1) uExtraF2B23X11 :=
+  Done.join (x := uExtraF2B23X11) (by decide +kernel) pExtraF2B23X110 pExtraF2B23X111
+private theorem pExtraF2B23X1 : Done test (-1) uExtraF2B23X1 :=
+  Done.join (x := uExtraF2B23X1) (by decide +kernel) pExtraF2B23X10 pExtraF2B23X11
+private theorem pExtraF2B23X : Done test (-1) uExtraF2B23X :=
+  Done.join (x := uExtraF2B23X) (by decide +kernel) pExtraF2B23X0 pExtraF2B23X1
+
+theorem ExtraF2B23 : Done test (-1) ((Job.root corner2).follow [false, false, true, true, true, true, false, true, false, true]) := pExtraF2B23X
+#print axioms FivePairs.ExtraFaces.ExtraF2B23
+
+end FivePairs.ExtraFaces

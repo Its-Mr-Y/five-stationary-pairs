@@ -1,0 +1,255 @@
+module
+
+public import JobsM0NG0
+public import JobsM0NG1
+public import JobsM0NG2
+public import JobsM0NG3
+public import JobsM0NG4
+public import JobsM0NG5
+public import JobsM0NG6
+public import JobsM0NG7
+public import JobsM0NG8
+public import JobsM0NG9
+public import JobsM0NG10
+
+@[expose] public section
+namespace FivePairs.ChartData
+open Cover ChartSpeed
+set_option maxHeartbeats 25000000
+set_option maxRecDepth 32768
+set_option Elab.async false
+
+private def xcheckJobM0N0 := (Job.root (roots true) 0 false ordinary1).child false
+private def xpM0NzMasterX00 := xcheckJobM0N0.child false
+private def xpM0NzMasterX000 := xpM0NzMasterX00.child false
+private def xpM0NzMasterX0000 := xpM0NzMasterX000.child false
+private def xpM0NzMasterX0001 := xpM0NzMasterX000.child true
+private theorem pM0NzMasterX000 : Done 16 0 xpM0NzMasterX000 :=
+  Done.join (x := xpM0NzMasterX000) (by decide +kernel) checkJobM0NB0 checkJobM0NB1
+private def xpM0NzMasterX001 := xpM0NzMasterX00.child true
+private def xpM0NzMasterX0010 := xpM0NzMasterX001.child false
+private def xpM0NzMasterX00100 := xpM0NzMasterX0010.child false
+private def xpM0NzMasterX00101 := xpM0NzMasterX0010.child true
+private theorem pM0NzMasterX0010 : Done 16 0 xpM0NzMasterX0010 :=
+  Done.join (x := xpM0NzMasterX0010) (by decide +kernel) checkJobM0NB2 checkJobM0NB3
+private def xpM0NzMasterX0011 := xpM0NzMasterX001.child true
+private theorem pM0NzMasterX001 : Done 16 0 xpM0NzMasterX001 :=
+  Done.join (x := xpM0NzMasterX001) (by decide +kernel) pM0NzMasterX0010 checkJobM0NB4
+private theorem pM0NzMasterX00 : Done 16 0 xpM0NzMasterX00 :=
+  Done.join (x := xpM0NzMasterX00) (by decide +kernel) pM0NzMasterX000 pM0NzMasterX001
+private def xpM0NzMasterX01 := xcheckJobM0N0.child true
+private def xpM0NzMasterX010 := xpM0NzMasterX01.child false
+private def xpM0NzMasterX0100 := xpM0NzMasterX010.child false
+private theorem pM0NzMasterX0100 : Done 16 0 xpM0NzMasterX0100 := ⟨by decide +kernel⟩
+private def xpM0NzMasterX0101 := xpM0NzMasterX010.child true
+private def xpM0NzMasterX01010 := xpM0NzMasterX0101.child false
+private def xpM0NzMasterX01011 := xpM0NzMasterX0101.child true
+private theorem pM0NzMasterX0101 : Done 16 0 xpM0NzMasterX0101 :=
+  Done.join (x := xpM0NzMasterX0101) (by decide +kernel) checkJobM0NB5 checkJobM0NB6
+private theorem pM0NzMasterX010 : Done 16 0 xpM0NzMasterX010 :=
+  Done.join (x := xpM0NzMasterX010) (by decide +kernel) pM0NzMasterX0100 pM0NzMasterX0101
+private def xpM0NzMasterX011 := xpM0NzMasterX01.child true
+private theorem pM0NzMasterX01 : Done 16 0 xpM0NzMasterX01 :=
+  Done.join (x := xpM0NzMasterX01) (by decide +kernel) pM0NzMasterX010 checkJobM0NB7
+private theorem pM0NzMasterX0 : Done 16 0 xcheckJobM0N0 :=
+  Done.join (x := xcheckJobM0N0) (by decide +kernel) pM0NzMasterX00 pM0NzMasterX01
+private def xcheckJobM0N1 := (Job.root (roots true) 0 false ordinary1).child true
+private def xpM0NzMasterX10 := xcheckJobM0N1.child false
+private def xpM0NzMasterX11 := xcheckJobM0N1.child true
+private def xpM0NzMasterX110 := xpM0NzMasterX11.child false
+private def xpM0NzMasterX111 := xpM0NzMasterX11.child true
+private def xpM0NzMasterX1110 := xpM0NzMasterX111.child false
+private def xpM0NzMasterX1111 := xpM0NzMasterX111.child true
+private def xpM0NzMasterX11110 := xpM0NzMasterX1111.child false
+private def xpM0NzMasterX111100 := xpM0NzMasterX11110.child false
+private def xpM0NzMasterX111101 := xpM0NzMasterX11110.child true
+private def xpM0NzMasterX1111010 := xpM0NzMasterX111101.child false
+private def xpM0NzMasterX1111011 := xpM0NzMasterX111101.child true
+private def xpM0NzMasterX11110110 := xpM0NzMasterX1111011.child false
+private theorem pM0NzMasterX11110110 : Done 16 0 xpM0NzMasterX11110110 := ⟨by decide +kernel⟩
+private def xpM0NzMasterX11110111 := xpM0NzMasterX1111011.child true
+private def xpM0NzMasterX111101110 := xpM0NzMasterX11110111.child false
+private theorem pM0NzMasterX111101110 : Done 16 0 xpM0NzMasterX111101110 := ⟨by decide +kernel⟩
+private def xpM0NzMasterX111101111 := xpM0NzMasterX11110111.child true
+private def xpM0NzMasterX1111011110 := xpM0NzMasterX111101111.child false
+private def xpM0NzMasterX11110111100 := xpM0NzMasterX1111011110.child false
+private def xpM0NzMasterX11110111101 := xpM0NzMasterX1111011110.child true
+private def xpM0NzMasterX111101111010 := xpM0NzMasterX11110111101.child false
+private def xpM0NzMasterX111101111011 := xpM0NzMasterX11110111101.child true
+private def xpM0NzMasterX1111011110110 := xpM0NzMasterX111101111011.child false
+private theorem pM0NzMasterX1111011110110 : Done 16 0 xpM0NzMasterX1111011110110 := ⟨by decide +kernel⟩
+private def xpM0NzMasterX1111011110111 := xpM0NzMasterX111101111011.child true
+private def xpM0NzMasterX11110111101110 := xpM0NzMasterX1111011110111.child false
+private def xpM0NzMasterX11110111101111 := xpM0NzMasterX1111011110111.child true
+private def xpM0NzMasterX111101111011110 := xpM0NzMasterX11110111101111.child false
+private theorem pM0NzMasterX111101111011110 : Done 16 0 xpM0NzMasterX111101111011110 := ⟨by decide +kernel⟩
+private def xpM0NzMasterX111101111011111 := xpM0NzMasterX11110111101111.child true
+private def xpM0NzMasterX1111011110111110 := xpM0NzMasterX111101111011111.child false
+private def xpM0NzMasterX1111011110111111 := xpM0NzMasterX111101111011111.child true
+private def xpM0NzMasterX11110111101111110 := xpM0NzMasterX1111011110111111.child false
+private def xpM0NzMasterX11110111101111111 := xpM0NzMasterX1111011110111111.child true
+private def xpM0NzMasterX111101111011111110 := xpM0NzMasterX11110111101111111.child false
+private theorem pM0NzMasterX111101111011111110 : Done 16 0 xpM0NzMasterX111101111011111110 := ⟨by decide +kernel⟩
+private def xpM0NzMasterX111101111011111111 := xpM0NzMasterX11110111101111111.child true
+private def xpM0NzMasterX1111011110111111110 := xpM0NzMasterX111101111011111111.child false
+private def xpM0NzMasterX1111011110111111111 := xpM0NzMasterX111101111011111111.child true
+private def xpM0NzMasterX11110111101111111110 := xpM0NzMasterX1111011110111111111.child false
+private def xpM0NzMasterX11110111101111111111 := xpM0NzMasterX1111011110111111111.child true
+private def xpM0NzMasterX111101111011111111110 := xpM0NzMasterX11110111101111111111.child false
+private def xpM0NzMasterX111101111011111111111 := xpM0NzMasterX11110111101111111111.child true
+private theorem pM0NzMasterX11110111101111111111 : Done 16 0 xpM0NzMasterX11110111101111111111 :=
+  Done.join (x := xpM0NzMasterX11110111101111111111) (by decide +kernel) checkJobM0NB20 checkJobM0NB21
+private theorem pM0NzMasterX1111011110111111111 : Done 16 0 xpM0NzMasterX1111011110111111111 :=
+  Done.join (x := xpM0NzMasterX1111011110111111111) (by decide +kernel) checkJobM0NB19 pM0NzMasterX11110111101111111111
+private theorem pM0NzMasterX111101111011111111 : Done 16 0 xpM0NzMasterX111101111011111111 :=
+  Done.join (x := xpM0NzMasterX111101111011111111) (by decide +kernel) checkJobM0NB18 pM0NzMasterX1111011110111111111
+private theorem pM0NzMasterX11110111101111111 : Done 16 0 xpM0NzMasterX11110111101111111 :=
+  Done.join (x := xpM0NzMasterX11110111101111111) (by decide +kernel) pM0NzMasterX111101111011111110 pM0NzMasterX111101111011111111
+private theorem pM0NzMasterX1111011110111111 : Done 16 0 xpM0NzMasterX1111011110111111 :=
+  Done.join (x := xpM0NzMasterX1111011110111111) (by decide +kernel) checkJobM0NB17 pM0NzMasterX11110111101111111
+private theorem pM0NzMasterX111101111011111 : Done 16 0 xpM0NzMasterX111101111011111 :=
+  Done.join (x := xpM0NzMasterX111101111011111) (by decide +kernel) checkJobM0NB16 pM0NzMasterX1111011110111111
+private theorem pM0NzMasterX11110111101111 : Done 16 0 xpM0NzMasterX11110111101111 :=
+  Done.join (x := xpM0NzMasterX11110111101111) (by decide +kernel) pM0NzMasterX111101111011110 pM0NzMasterX111101111011111
+private theorem pM0NzMasterX1111011110111 : Done 16 0 xpM0NzMasterX1111011110111 :=
+  Done.join (x := xpM0NzMasterX1111011110111) (by decide +kernel) checkJobM0NB15 pM0NzMasterX11110111101111
+private theorem pM0NzMasterX111101111011 : Done 16 0 xpM0NzMasterX111101111011 :=
+  Done.join (x := xpM0NzMasterX111101111011) (by decide +kernel) pM0NzMasterX1111011110110 pM0NzMasterX1111011110111
+private theorem pM0NzMasterX11110111101 : Done 16 0 xpM0NzMasterX11110111101 :=
+  Done.join (x := xpM0NzMasterX11110111101) (by decide +kernel) checkJobM0NB14 pM0NzMasterX111101111011
+private theorem pM0NzMasterX1111011110 : Done 16 0 xpM0NzMasterX1111011110 :=
+  Done.join (x := xpM0NzMasterX1111011110) (by decide +kernel) checkJobM0NB13 pM0NzMasterX11110111101
+private def xpM0NzMasterX1111011111 := xpM0NzMasterX111101111.child true
+private def xpM0NzMasterX11110111110 := xpM0NzMasterX1111011111.child false
+private def xpM0NzMasterX11110111111 := xpM0NzMasterX1111011111.child true
+private def xpM0NzMasterX111101111110 := xpM0NzMasterX11110111111.child false
+private def xpM0NzMasterX111101111111 := xpM0NzMasterX11110111111.child true
+private def xpM0NzMasterX1111011111110 := xpM0NzMasterX111101111111.child false
+private def xpM0NzMasterX1111011111111 := xpM0NzMasterX111101111111.child true
+private def xpM0NzMasterX11110111111110 := xpM0NzMasterX1111011111111.child false
+private theorem pM0NzMasterX11110111111110 : Done 16 0 xpM0NzMasterX11110111111110 := ⟨by decide +kernel⟩
+private def xpM0NzMasterX11110111111111 := xpM0NzMasterX1111011111111.child true
+private def xpM0NzMasterX111101111111110 := xpM0NzMasterX11110111111111.child false
+private def xpM0NzMasterX1111011111111100 := xpM0NzMasterX111101111111110.child false
+private def xpM0NzMasterX1111011111111101 := xpM0NzMasterX111101111111110.child true
+private def xpM0NzMasterX11110111111111010 := xpM0NzMasterX1111011111111101.child false
+private def xpM0NzMasterX11110111111111011 := xpM0NzMasterX1111011111111101.child true
+private def xpM0NzMasterX111101111111110110 := xpM0NzMasterX11110111111111011.child false
+private def xpM0NzMasterX111101111111110111 := xpM0NzMasterX11110111111111011.child true
+private def xpM0NzMasterX1111011111111101110 := xpM0NzMasterX111101111111110111.child false
+private def xpM0NzMasterX1111011111111101111 := xpM0NzMasterX111101111111110111.child true
+private def xpM0NzMasterX11110111111111011110 := xpM0NzMasterX1111011111111101111.child false
+private def xpM0NzMasterX111101111111110111100 := xpM0NzMasterX11110111111111011110.child false
+private def xpM0NzMasterX111101111111110111101 := xpM0NzMasterX11110111111111011110.child true
+private def xpM0NzMasterX1111011111111101111010 := xpM0NzMasterX111101111111110111101.child false
+private def xpM0NzMasterX1111011111111101111011 := xpM0NzMasterX111101111111110111101.child true
+private def xpM0NzMasterX11110111111111011110110 := xpM0NzMasterX1111011111111101111011.child false
+private def xpM0NzMasterX11110111111111011110111 := xpM0NzMasterX1111011111111101111011.child true
+private def xpM0NzMasterX111101111111110111101110 := xpM0NzMasterX11110111111111011110111.child false
+private def xpM0NzMasterX111101111111110111101111 := xpM0NzMasterX11110111111111011110111.child true
+private def xpM0NzMasterX1111011111111101111011110 := xpM0NzMasterX111101111111110111101111.child false
+private def xpM0NzMasterX1111011111111101111011111 := xpM0NzMasterX111101111111110111101111.child true
+private theorem pM0NzMasterX111101111111110111101111 : Done 16 0 xpM0NzMasterX111101111111110111101111 :=
+  Done.join (x := xpM0NzMasterX111101111111110111101111) (by decide +kernel) checkJobM0NB33 checkJobM0NB34
+private theorem pM0NzMasterX11110111111111011110111 : Done 16 0 xpM0NzMasterX11110111111111011110111 :=
+  Done.join (x := xpM0NzMasterX11110111111111011110111) (by decide +kernel) checkJobM0NB32 pM0NzMasterX111101111111110111101111
+private theorem pM0NzMasterX1111011111111101111011 : Done 16 0 xpM0NzMasterX1111011111111101111011 :=
+  Done.join (x := xpM0NzMasterX1111011111111101111011) (by decide +kernel) checkJobM0NB31 pM0NzMasterX11110111111111011110111
+private theorem pM0NzMasterX111101111111110111101 : Done 16 0 xpM0NzMasterX111101111111110111101 :=
+  Done.join (x := xpM0NzMasterX111101111111110111101) (by decide +kernel) checkJobM0NB30 pM0NzMasterX1111011111111101111011
+private theorem pM0NzMasterX11110111111111011110 : Done 16 0 xpM0NzMasterX11110111111111011110 :=
+  Done.join (x := xpM0NzMasterX11110111111111011110) (by decide +kernel) checkJobM0NB29 pM0NzMasterX111101111111110111101
+private def xpM0NzMasterX11110111111111011111 := xpM0NzMasterX1111011111111101111.child true
+private def xpM0NzMasterX111101111111110111110 := xpM0NzMasterX11110111111111011111.child false
+private def xpM0NzMasterX111101111111110111111 := xpM0NzMasterX11110111111111011111.child true
+private theorem pM0NzMasterX11110111111111011111 : Done 16 0 xpM0NzMasterX11110111111111011111 :=
+  Done.join (x := xpM0NzMasterX11110111111111011111) (by decide +kernel) checkJobM0NB35 checkJobM0NB36
+private theorem pM0NzMasterX1111011111111101111 : Done 16 0 xpM0NzMasterX1111011111111101111 :=
+  Done.join (x := xpM0NzMasterX1111011111111101111) (by decide +kernel) pM0NzMasterX11110111111111011110 pM0NzMasterX11110111111111011111
+private theorem pM0NzMasterX111101111111110111 : Done 16 0 xpM0NzMasterX111101111111110111 :=
+  Done.join (x := xpM0NzMasterX111101111111110111) (by decide +kernel) checkJobM0NB28 pM0NzMasterX1111011111111101111
+private theorem pM0NzMasterX11110111111111011 : Done 16 0 xpM0NzMasterX11110111111111011 :=
+  Done.join (x := xpM0NzMasterX11110111111111011) (by decide +kernel) checkJobM0NB27 pM0NzMasterX111101111111110111
+private theorem pM0NzMasterX1111011111111101 : Done 16 0 xpM0NzMasterX1111011111111101 :=
+  Done.join (x := xpM0NzMasterX1111011111111101) (by decide +kernel) checkJobM0NB26 pM0NzMasterX11110111111111011
+private theorem pM0NzMasterX111101111111110 : Done 16 0 xpM0NzMasterX111101111111110 :=
+  Done.join (x := xpM0NzMasterX111101111111110) (by decide +kernel) checkJobM0NB25 pM0NzMasterX1111011111111101
+private def xpM0NzMasterX111101111111111 := xpM0NzMasterX11110111111111.child true
+private theorem pM0NzMasterX11110111111111 : Done 16 0 xpM0NzMasterX11110111111111 :=
+  Done.join (x := xpM0NzMasterX11110111111111) (by decide +kernel) pM0NzMasterX111101111111110 checkJobM0NB37
+private theorem pM0NzMasterX1111011111111 : Done 16 0 xpM0NzMasterX1111011111111 :=
+  Done.join (x := xpM0NzMasterX1111011111111) (by decide +kernel) pM0NzMasterX11110111111110 pM0NzMasterX11110111111111
+private theorem pM0NzMasterX111101111111 : Done 16 0 xpM0NzMasterX111101111111 :=
+  Done.join (x := xpM0NzMasterX111101111111) (by decide +kernel) checkJobM0NB24 pM0NzMasterX1111011111111
+private theorem pM0NzMasterX11110111111 : Done 16 0 xpM0NzMasterX11110111111 :=
+  Done.join (x := xpM0NzMasterX11110111111) (by decide +kernel) checkJobM0NB23 pM0NzMasterX111101111111
+private theorem pM0NzMasterX1111011111 : Done 16 0 xpM0NzMasterX1111011111 :=
+  Done.join (x := xpM0NzMasterX1111011111) (by decide +kernel) checkJobM0NB22 pM0NzMasterX11110111111
+private theorem pM0NzMasterX111101111 : Done 16 0 xpM0NzMasterX111101111 :=
+  Done.join (x := xpM0NzMasterX111101111) (by decide +kernel) pM0NzMasterX1111011110 pM0NzMasterX1111011111
+private theorem pM0NzMasterX11110111 : Done 16 0 xpM0NzMasterX11110111 :=
+  Done.join (x := xpM0NzMasterX11110111) (by decide +kernel) pM0NzMasterX111101110 pM0NzMasterX111101111
+private theorem pM0NzMasterX1111011 : Done 16 0 xpM0NzMasterX1111011 :=
+  Done.join (x := xpM0NzMasterX1111011) (by decide +kernel) pM0NzMasterX11110110 pM0NzMasterX11110111
+private theorem pM0NzMasterX111101 : Done 16 0 xpM0NzMasterX111101 :=
+  Done.join (x := xpM0NzMasterX111101) (by decide +kernel) checkJobM0NB12 pM0NzMasterX1111011
+private theorem pM0NzMasterX11110 : Done 16 0 xpM0NzMasterX11110 :=
+  Done.join (x := xpM0NzMasterX11110) (by decide +kernel) checkJobM0NB11 pM0NzMasterX111101
+private def xpM0NzMasterX11111 := xpM0NzMasterX1111.child true
+private def xpM0NzMasterX111110 := xpM0NzMasterX11111.child false
+private def xpM0NzMasterX111111 := xpM0NzMasterX11111.child true
+private def xpM0NzMasterX1111110 := xpM0NzMasterX111111.child false
+private def xpM0NzMasterX1111111 := xpM0NzMasterX111111.child true
+private def xpM0NzMasterX11111110 := xpM0NzMasterX1111111.child false
+private theorem pM0NzMasterX11111110 : Done 16 0 xpM0NzMasterX11111110 := ⟨by decide +kernel⟩
+private def xpM0NzMasterX11111111 := xpM0NzMasterX1111111.child true
+private def xpM0NzMasterX111111110 := xpM0NzMasterX11111111.child false
+private theorem pM0NzMasterX111111110 : Done 16 0 xpM0NzMasterX111111110 := ⟨by decide +kernel⟩
+private def xpM0NzMasterX111111111 := xpM0NzMasterX11111111.child true
+private def xpM0NzMasterX1111111110 := xpM0NzMasterX111111111.child false
+private def xpM0NzMasterX11111111100 := xpM0NzMasterX1111111110.child false
+private def xpM0NzMasterX11111111101 := xpM0NzMasterX1111111110.child true
+private def xpM0NzMasterX111111111010 := xpM0NzMasterX11111111101.child false
+private def xpM0NzMasterX111111111011 := xpM0NzMasterX11111111101.child true
+private def xpM0NzMasterX1111111110110 := xpM0NzMasterX111111111011.child false
+private theorem pM0NzMasterX1111111110110 : Done 16 0 xpM0NzMasterX1111111110110 := ⟨by decide +kernel⟩
+private def xpM0NzMasterX1111111110111 := xpM0NzMasterX111111111011.child true
+private def xpM0NzMasterX11111111101110 := xpM0NzMasterX1111111110111.child false
+private theorem pM0NzMasterX11111111101110 : Done 16 0 xpM0NzMasterX11111111101110 := ⟨by decide +kernel⟩
+private def xpM0NzMasterX11111111101111 := xpM0NzMasterX1111111110111.child true
+private def xpM0NzMasterX111111111011110 := xpM0NzMasterX11111111101111.child false
+private def xpM0NzMasterX111111111011111 := xpM0NzMasterX11111111101111.child true
+private theorem pM0NzMasterX11111111101111 : Done 16 0 xpM0NzMasterX11111111101111 :=
+  Done.join (x := xpM0NzMasterX11111111101111) (by decide +kernel) checkJobM0NB42 checkJobM0NB43
+private theorem pM0NzMasterX1111111110111 : Done 16 0 xpM0NzMasterX1111111110111 :=
+  Done.join (x := xpM0NzMasterX1111111110111) (by decide +kernel) pM0NzMasterX11111111101110 pM0NzMasterX11111111101111
+private theorem pM0NzMasterX111111111011 : Done 16 0 xpM0NzMasterX111111111011 :=
+  Done.join (x := xpM0NzMasterX111111111011) (by decide +kernel) pM0NzMasterX1111111110110 pM0NzMasterX1111111110111
+private theorem pM0NzMasterX11111111101 : Done 16 0 xpM0NzMasterX11111111101 :=
+  Done.join (x := xpM0NzMasterX11111111101) (by decide +kernel) checkJobM0NB41 pM0NzMasterX111111111011
+private theorem pM0NzMasterX1111111110 : Done 16 0 xpM0NzMasterX1111111110 :=
+  Done.join (x := xpM0NzMasterX1111111110) (by decide +kernel) checkJobM0NB40 pM0NzMasterX11111111101
+private def xpM0NzMasterX1111111111 := xpM0NzMasterX111111111.child true
+private theorem pM0NzMasterX111111111 : Done 16 0 xpM0NzMasterX111111111 :=
+  Done.join (x := xpM0NzMasterX111111111) (by decide +kernel) pM0NzMasterX1111111110 checkJobM0NB44
+private theorem pM0NzMasterX11111111 : Done 16 0 xpM0NzMasterX11111111 :=
+  Done.join (x := xpM0NzMasterX11111111) (by decide +kernel) pM0NzMasterX111111110 pM0NzMasterX111111111
+private theorem pM0NzMasterX1111111 : Done 16 0 xpM0NzMasterX1111111 :=
+  Done.join (x := xpM0NzMasterX1111111) (by decide +kernel) pM0NzMasterX11111110 pM0NzMasterX11111111
+private theorem pM0NzMasterX111111 : Done 16 0 xpM0NzMasterX111111 :=
+  Done.join (x := xpM0NzMasterX111111) (by decide +kernel) checkJobM0NB39 pM0NzMasterX1111111
+private theorem pM0NzMasterX11111 : Done 16 0 xpM0NzMasterX11111 :=
+  Done.join (x := xpM0NzMasterX11111) (by decide +kernel) checkJobM0NB38 pM0NzMasterX111111
+private theorem pM0NzMasterX1111 : Done 16 0 xpM0NzMasterX1111 :=
+  Done.join (x := xpM0NzMasterX1111) (by decide +kernel) pM0NzMasterX11110 pM0NzMasterX11111
+private theorem pM0NzMasterX111 : Done 16 0 xpM0NzMasterX111 :=
+  Done.join (x := xpM0NzMasterX111) (by decide +kernel) checkJobM0NB10 pM0NzMasterX1111
+private theorem pM0NzMasterX11 : Done 16 0 xpM0NzMasterX11 :=
+  Done.join (x := xpM0NzMasterX11) (by decide +kernel) checkJobM0NB9 pM0NzMasterX111
+private theorem pM0NzMasterX1 : Done 16 0 xcheckJobM0N1 :=
+  Done.join (x := xcheckJobM0N1) (by decide +kernel) checkJobM0NB8 pM0NzMasterX11
+theorem checkJobM0N : Done 16 0 (Job.root (roots true) 0 false ordinary1) :=
+  Done.join (x := (Job.root (roots true) 0 false ordinary1)) (by decide +kernel) pM0NzMasterX0 pM0NzMasterX1
+
+#print axioms FivePairs.ChartData.checkJobM0N
+end FivePairs.ChartData

@@ -1,6 +1,7 @@
 # From a checkout with Lean, Lake and Git on PATH, run
 # pwsh -NoProfile -File ./lean/verify.ps1 -FetchCache
-param([switch]$FetchCache)
+param([switch]$FetchCache, [switch]$CacheOnly)
+if ($CacheOnly -and -not $FetchCache) { throw "-CacheOnly requires -FetchCache" }
 $ErrorActionPreference = 'Stop'
 
 function Invoke-FivePairsLake {
@@ -18,6 +19,7 @@ try {
         if (-not $imports) { throw "No Mathlib modules found" }
         Invoke-FivePairsLake -LakeArguments (@('exe','cache','get') + $imports)
     }
+    if ($CacheOnly) { return }
     Invoke-FivePairsLake -LakeArguments @('build')
     Invoke-FivePairsLake -LakeArguments @('env','lean','OrbitChecks.lean')
     Invoke-FivePairsLake -LakeArguments @('env','lean','Audit.lean')

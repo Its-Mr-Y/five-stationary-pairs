@@ -1,0 +1,458 @@
+module	group	leaf_count	lean_exit	elapsed_seconds
+ExtraF2B0	additional	0	0	4.04
+ExtraF2B1	additional	177	0	23.43
+ExtraF2B10	additional	198	0	21.06
+ExtraF2B11	additional	174	0	18.18
+ExtraF2B12	additional	0	0	6.07
+ExtraF2B13	additional	138	0	20.84
+ExtraF2B14	additional	144	0	14.98
+ExtraF2B15	additional	215	0	28.81
+ExtraF2B16	additional	109	0	20.96
+ExtraF2B17	additional	229	0	20.71
+ExtraF2B18	additional	90	0	13.78
+ExtraF2B19	additional	248	0	25.16
+ExtraF2B2	additional	154	0	21.08
+ExtraF2B20	additional	244	0	15.12
+ExtraF2B21	additional	0	0	4.37
+ExtraF2B22	additional	170	0	19.31
+ExtraF2B23	additional	134	0	16.44
+ExtraF2B24	additional	75	0	11.93
+ExtraF2B25	additional	210	0	25.36
+ExtraF2B26	additional	231	0	30.52
+ExtraF2B27	additional	61	0	11.3
+ExtraF2B28	additional	180	0	15.4
+ExtraF2B29	additional	170	0	14
+ExtraF2B3	additional	213	0	28.12
+ExtraF2B30	additional	218	0	23.02
+ExtraF2B31	additional	0	0	6.45
+ExtraF2B32	additional	148	0	26.71
+ExtraF2B33	additional	140	0	24.47
+ExtraF2B34	additional	140	0	25.57
+ExtraF2B35	additional	129	0	21.42
+ExtraF2B36	additional	0	0	6.52
+ExtraF2B37	additional	149	0	20.52
+ExtraF2B38	additional	157	0	21.1
+ExtraF2B39	additional	122	0	18.64
+ExtraF2B4	additional	181	0	24.21
+ExtraF2B40	additional	135	0	19.45
+ExtraF2B41	additional	0	0	4.21
+ExtraF2B42	additional	220	0	23.26
+ExtraF2B43	additional	182	0	21.84
+ExtraF2B44	additional	138	0	19.05
+ExtraF2B45	additional	97	0	13.27
+ExtraF2B46	additional	236	0	22.03
+ExtraF2B47	additional	247	0	25.45
+ExtraF2B48	additional	234	0	19.88
+ExtraF2B49	additional	10	0	5.63
+ExtraF2B5	additional	0	0	4.65
+ExtraF2B50	additional	195	0	20.33
+ExtraF2B51	additional	217	0	25.03
+ExtraF2B52	additional	98	0	14.29
+ExtraF2B53	additional	247	0	24.73
+ExtraF2B54	additional	208	0	27.65
+ExtraF2B55	additional	179	0	25.93
+ExtraF2B56	additional	220	0	36.63
+ExtraF2B57	additional	0	0	5.54
+ExtraF2B58	additional	0	0	5.53
+ExtraF2B59	additional	214	0	33.08
+ExtraF2B6	additional	0	0	4.3
+ExtraF2B60	additional	98	0	17.1
+ExtraF2B61	additional	16	0	7.83
+ExtraF2B62	additional	232	0	20.91
+ExtraF2B63	additional	198	0	23.21
+ExtraF2B64	additional	0	0	5.63
+ExtraF2B65	additional	174	0	26.94
+ExtraF2B66	additional	87	0	12.87
+ExtraF2B67	additional	16	0	6.18
+ExtraF2B68	additional	180	0	17.63
+ExtraF2B69	additional	221	0	21.67
+ExtraF2B7	additional	65	0	10.04
+ExtraF2B70	additional	202	0	22.71
+ExtraF2B71	additional	82	0	13.77
+ExtraF2B72	additional	197	0	29.69
+ExtraF2B73	additional	74	0	17.95
+ExtraF2B74	additional	178	0	28.79
+ExtraF2B75	additional	177	0	28.03
+ExtraF2B76	additional	0	0	6.05
+ExtraF2B77	additional	218	0	31.97
+ExtraF2B78	additional	16	0	8.05
+ExtraF2B79	additional	247	0	28.66
+ExtraF2B8	additional	206	0	20.2
+ExtraF2B80	additional	123	0	17.65
+ExtraF2B81	additional	154	0	14.86
+ExtraF2B82	additional	194	0	24.8
+ExtraF2B83	additional	189	0	24.6
+ExtraF2B84	additional	16	0	7.07
+ExtraF2B85	additional	109	0	15.32
+ExtraF2B86	additional	185	0	25.7
+ExtraF2B87	additional	89	0	13.99
+ExtraF2B88	additional	175	0	17.8
+ExtraF2B89	additional	165	0	22.74
+ExtraF2B9	additional	127	0	11.71
+ExtraF2B90	additional	215	0	21.88
+ExtraF2B91	additional	194	0	17.81
+ExtraF6B0	additional	68	0	15.51
+ExtraF6B1	additional	0	0	6
+ExtraF6B10	additional	137	0	16.62
+ExtraF6B11	additional	202	0	21.03
+ExtraF6B12	additional	91	0	12.68
+ExtraF6B13	additional	0	0	4.61
+ExtraF6B14	additional	126	0	13.79
+ExtraF6B15	additional	156	0	19.03
+ExtraF6B2	additional	147	0	21.17
+ExtraF6B3	additional	127	0	16.54
+ExtraF6B4	additional	92	0	14.4
+ExtraF6B5	additional	0	0	3.86
+ExtraF6B6	additional	158	0	18.51
+ExtraF6B7	additional	112	0	18.63
+ExtraF6B8	additional	109	0	16.18
+ExtraF6B9	additional	0	0	4.64
+JobsM0N	ordinary join	0	0	6.88
+JobsM0NG0	ordinary negative	126	0	31.45
+JobsM0NG1	ordinary negative	111	0	27.63
+JobsM0NG10	ordinary negative	43	0	21.57
+JobsM0NG2	ordinary negative	110	0	17.91
+JobsM0NG3	ordinary negative	112	0	18.05
+JobsM0NG4	ordinary negative	122	0	33.68
+JobsM0NG5	ordinary negative	44	0	12.98
+JobsM0NG6	ordinary negative	88	0	30.53
+JobsM0NG7	ordinary negative	96	0	22.93
+JobsM0NG8	ordinary negative	74	0	27.22
+JobsM0NG9	ordinary negative	107	0	37.42
+JobsM0P	ordinary join	0	0	5.71
+JobsM0PG0	ordinary positive	126	0	27.45
+JobsM0PG1	ordinary positive	111	0	21.28
+JobsM0PG2	ordinary positive	110	0	19.85
+JobsM0PG3	ordinary positive	123	0	43.42
+JobsM0PG4	ordinary positive	123	0	85.1
+JobsM0PG5	ordinary positive	120	0	112.72
+JobsM0PG6	ordinary positive	96	0	78.5
+JobsM0PG7	ordinary positive	74	0	54.55
+JobsM0PG8	ordinary positive	107	0	67.5
+JobsM0PG9	ordinary positive	43	0	31.34
+JobsM10N	ordinary negative	5	0	7.01
+JobsM10P	ordinary positive	5	0	6
+JobsM1N	ordinary join	0	0	5.19
+JobsM1NG0	ordinary negative	65	0	15.4
+JobsM1NG1	ordinary negative	127	0	30
+JobsM1NG10	ordinary negative	40	0	25.56
+JobsM1NG11	ordinary negative	97	0	64.36
+JobsM1NG12	ordinary negative	109	0	68.75
+JobsM1NG2	ordinary negative	90	0	26.74
+JobsM1NG3	ordinary negative	86	0	24.21
+JobsM1NG4	ordinary negative	58	0	15.53
+JobsM1NG5	ordinary negative	91	0	30.24
+JobsM1NG6	ordinary negative	88	0	27.18
+JobsM1NG7	ordinary negative	107	0	27.08
+JobsM1NG8	ordinary negative	118	0	40.09
+JobsM1NG9	ordinary negative	127	0	39.55
+JobsM1P	ordinary join	0	0	5.05
+JobsM1PG0	ordinary positive	65	0	11.68
+JobsM1PG1	ordinary positive	127	0	19.97
+JobsM1PG10	ordinary positive	104	0	69.48
+JobsM1PG11	ordinary positive	98	0	59.58
+JobsM1PG12	ordinary positive	44	0	27.73
+JobsM1PG2	ordinary positive	90	0	18.7
+JobsM1PG3	ordinary positive	86	0	16.38
+JobsM1PG4	ordinary positive	58	0	9.93
+JobsM1PG5	ordinary positive	91	0	17.05
+JobsM1PG6	ordinary positive	88	0	15.56
+JobsM1PG7	ordinary positive	107	0	16.98
+JobsM1PG8	ordinary positive	118	0	19.32
+JobsM1PG9	ordinary positive	127	0	22.79
+JobsM2N	ordinary join	0	0	6.92
+JobsM2NG0	ordinary negative	130	0	30.75
+JobsM2NG1	ordinary negative	87	0	22.55
+JobsM2NG2	ordinary negative	130	0	24.29
+JobsM2NG3	ordinary negative	116	0	39.85
+JobsM2NG4	ordinary negative	55	0	21.16
+JobsM2NG5	ordinary negative	124	0	50.25
+JobsM2NG6	ordinary negative	76	0	25.53
+JobsM2NG7	ordinary negative	109	0	56.55
+JobsM2P	ordinary join	0	0	7.69
+JobsM2PG0	ordinary positive	130	0	23.4
+JobsM2PG1	ordinary positive	87	0	13.94
+JobsM2PG2	ordinary positive	130	0	20.63
+JobsM2PG3	ordinary positive	116	0	50.15
+JobsM2PG4	ordinary positive	74	0	40.05
+JobsM2PG5	ordinary positive	125	0	102.42
+JobsM2PG6	ordinary positive	56	0	32.96
+JobsM2PG7	ordinary positive	109	0	108.86
+JobsM3N	ordinary join	0	0	5.81
+JobsM3NG0	ordinary negative	120	0	25.13
+JobsM3NG1	ordinary negative	96	0	23.44
+JobsM3P	ordinary join	0	0	6.29
+JobsM3PG0	ordinary positive	120	0	18.61
+JobsM3PG1	ordinary positive	96	0	20.73
+JobsM4N	ordinary join	0	0	7.15
+JobsM4NG0	ordinary negative	74	0	13.13
+JobsM4NG1	ordinary negative	127	0	22.22
+JobsM4NG2	ordinary negative	74	0	28.4
+JobsM4NG3	ordinary negative	98	0	54.73
+JobsM4P	ordinary join	0	0	8
+JobsM4PG0	ordinary positive	74	0	15.73
+JobsM4PG1	ordinary positive	127	0	20.09
+JobsM4PG2	ordinary positive	74	0	22.84
+JobsM4PG3	ordinary positive	98	0	36.43
+JobsM5N	ordinary join	0	0	6.44
+JobsM5NG0	ordinary negative	64	0	19.11
+JobsM5NG1	ordinary negative	122	0	28.37
+JobsM5NG2	ordinary negative	94	0	20.45
+JobsM5NG3	ordinary negative	112	0	35.55
+JobsM5P	ordinary join	0	0	6.91
+JobsM5PG0	ordinary positive	64	0	14.45
+JobsM5PG1	ordinary positive	122	0	19.27
+JobsM5PG2	ordinary positive	94	0	33.54
+JobsM5PG3	ordinary positive	112	0	63.13
+JobsM6N	ordinary join	0	0	6.92
+JobsM6NG0	ordinary negative	107	0	21.38
+JobsM6NG1	ordinary negative	63	0	19.31
+JobsM6P	ordinary join	0	0	6.76
+JobsM6PG0	ordinary positive	107	0	14.23
+JobsM6PG1	ordinary positive	63	0	24.17
+JobsM7N	ordinary negative	64	0	24.7
+JobsM7P	ordinary positive	64	0	20.89
+JobsM8N	ordinary negative	50	0	17.85
+JobsM8P	ordinary positive	50	0	16.9
+JobsM9N	ordinary negative	20	0	12.86
+JobsM9P	ordinary positive	20	0	11.89
+JobsP0N	ordinary join	0	0	6.75
+JobsP0NG0	ordinary negative	127	0	20.31
+JobsP0NG1	ordinary negative	125	0	17.42
+JobsP0NG2	ordinary negative	90	0	18.82
+JobsP0NG3	ordinary negative	124	0	21.29
+JobsP0NG4	ordinary negative	120	0	17.46
+JobsP0NG5	ordinary negative	102	0	19.63
+JobsP0NG6	ordinary negative	125	0	18.56
+JobsP0P	ordinary join	0	0	6.32
+JobsP0PG0	ordinary positive	127	0	19.94
+JobsP0PG1	ordinary positive	125	0	17.86
+JobsP0PG2	ordinary positive	90	0	14.04
+JobsP0PG3	ordinary positive	124	0	17.54
+JobsP0PG4	ordinary positive	120	0	19.22
+JobsP0PG5	ordinary positive	102	0	17.19
+JobsP0PG6	ordinary positive	125	0	29.62
+JobsP10N	ordinary negative	76	0	38.97
+JobsP10P	ordinary positive	76	0	44.44
+JobsP1N	ordinary join	0	0	5.25
+JobsP1NG0	ordinary negative	48	0	16.48
+JobsP1NG1	ordinary negative	126	0	32.12
+JobsP1NG10	ordinary negative	116	0	61
+JobsP1NG11	ordinary negative	65	0	38.57
+JobsP1NG2	ordinary negative	119	0	36.81
+JobsP1NG3	ordinary negative	68	0	21.57
+JobsP1NG4	ordinary negative	119	0	33.86
+JobsP1NG5	ordinary negative	84	0	22.58
+JobsP1NG6	ordinary negative	94	0	23.68
+JobsP1NG7	ordinary negative	119	0	27.32
+JobsP1NG8	ordinary negative	98	0	36.64
+JobsP1NG9	ordinary negative	80	0	32.16
+JobsP1P	ordinary join	0	0	4.94
+JobsP1PG0	ordinary positive	48	0	14.92
+JobsP1PG1	ordinary positive	126	0	30.79
+JobsP1PG10	ordinary positive	116	0	54.03
+JobsP1PG11	ordinary positive	65	0	35.64
+JobsP1PG2	ordinary positive	119	0	28.33
+JobsP1PG3	ordinary positive	68	0	20.74
+JobsP1PG4	ordinary positive	119	0	27.92
+JobsP1PG5	ordinary positive	84	0	22.08
+JobsP1PG6	ordinary positive	94	0	20.05
+JobsP1PG7	ordinary positive	119	0	22.2
+JobsP1PG8	ordinary positive	98	0	50.57
+JobsP1PG9	ordinary positive	80	0	35.14
+JobsP2N	ordinary join	0	0	6.19
+JobsP2NG0	ordinary negative	111	0	35.17
+JobsP2NG1	ordinary negative	117	0	31.01
+JobsP2NG10	ordinary negative	117	0	24.48
+JobsP2NG11	ordinary negative	116	0	37.05
+JobsP2NG12	ordinary negative	93	0	33.91
+JobsP2NG13	ordinary negative	95	0	28.11
+JobsP2NG14	ordinary negative	82	0	32.5
+JobsP2NG2	ordinary negative	118	0	29.87
+JobsP2NG3	ordinary negative	80	0	22.23
+JobsP2NG4	ordinary negative	103	0	27.62
+JobsP2NG5	ordinary negative	99	0	29.52
+JobsP2NG6	ordinary negative	67	0	21.85
+JobsP2NG7	ordinary negative	119	0	30.79
+JobsP2NG8	ordinary negative	113	0	24.52
+JobsP2NG9	ordinary negative	103	0	20.2
+JobsP2P	ordinary join	0	0	5.61
+JobsP2PG0	ordinary positive	111	0	26.31
+JobsP2PG1	ordinary positive	117	0	27.97
+JobsP2PG10	ordinary positive	117	0	31.11
+JobsP2PG11	ordinary positive	116	0	64.09
+JobsP2PG12	ordinary positive	93	0	55.46
+JobsP2PG13	ordinary positive	95	0	59.67
+JobsP2PG14	ordinary positive	82	0	64.06
+JobsP2PG2	ordinary positive	118	0	26.99
+JobsP2PG3	ordinary positive	80	0	20.55
+JobsP2PG4	ordinary positive	103	0	22.03
+JobsP2PG5	ordinary positive	99	0	17.9
+JobsP2PG6	ordinary positive	67	0	16.03
+JobsP2PG7	ordinary positive	119	0	24.36
+JobsP2PG8	ordinary positive	113	0	28.17
+JobsP2PG9	ordinary positive	103	0	22.86
+JobsP3N	ordinary join	0	0	6.83
+JobsP3NG0	ordinary negative	103	0	31.92
+JobsP3NG1	ordinary negative	92	0	29.61
+JobsP3NG2	ordinary negative	58	0	31.56
+JobsP3P	ordinary join	0	0	6.21
+JobsP3PG0	ordinary positive	103	0	21.33
+JobsP3PG1	ordinary positive	92	0	32.15
+JobsP3PG2	ordinary positive	58	0	30.78
+JobsP4N	ordinary join	0	0	7.38
+JobsP4NG0	ordinary negative	124	0	29.27
+JobsP4NG1	ordinary negative	114	0	24.56
+JobsP4NG2	ordinary negative	126	0	30.18
+JobsP4NG3	ordinary negative	130	0	38.68
+JobsP4NG4	ordinary negative	120	0	49.69
+JobsP4P	ordinary join	0	0	7.65
+JobsP4PG0	ordinary positive	63	0	12.6
+JobsP4PG1	ordinary positive	100	0	17.29
+JobsP4PG2	ordinary positive	95	0	19.37
+JobsP4PG3	ordinary positive	106	0	37.05
+JobsP4PG4	ordinary positive	130	0	48.6
+JobsP4PG5	ordinary positive	120	0	64.23
+JobsP5N	ordinary join	0	0	6.77
+JobsP5NG0	ordinary negative	107	0	29.22
+JobsP5NG1	ordinary negative	91	0	24.57
+JobsP5P	ordinary join	0	0	6.24
+JobsP5PG0	ordinary positive	121	0	23.16
+JobsP5PG1	ordinary positive	77	0	33.57
+JobsP6N	ordinary join	0	0	7.12
+JobsP6NG0	ordinary negative	66	0	13.96
+JobsP6NG1	ordinary negative	130	0	26.94
+JobsP6NG2	ordinary negative	71	0	16.05
+JobsP6NG3	ordinary negative	82	0	18.6
+JobsP6NG4	ordinary negative	105	0	20.31
+JobsP6NG5	ordinary negative	74	0	13.6
+JobsP6NG6	ordinary negative	103	0	19.37
+JobsP6NG7	ordinary negative	105	0	18.25
+JobsP6P	ordinary join	0	0	6.91
+JobsP6PG0	ordinary positive	66	0	9.12
+JobsP6PG1	ordinary positive	130	0	21.69
+JobsP6PG2	ordinary positive	71	0	15.91
+JobsP6PG3	ordinary positive	82	0	10.58
+JobsP6PG4	ordinary positive	105	0	12.08
+JobsP6PG5	ordinary positive	74	0	11.19
+JobsP6PG6	ordinary positive	103	0	14.12
+JobsP6PG7	ordinary positive	105	0	21.52
+JobsP7N	ordinary negative	70	0	24.05
+JobsP7P	ordinary positive	70	0	25.69
+JobsP8N	ordinary join	0	0	6.79
+JobsP8NG0	ordinary negative	101	0	30.69
+JobsP8NG1	ordinary negative	79	0	36.82
+JobsP8P	ordinary join	0	0	6.68
+JobsP8PG0	ordinary positive	101	0	36.25
+JobsP8PG1	ordinary positive	79	0	45.17
+JobsP9N	ordinary negative	78	0	47.29
+JobsP9P	ordinary positive	78	0	43.74
+RowsF0N0	other faces	8	0	20.9
+RowsF0N104	other faces	32	0	90.57
+RowsF0N136	other faces	3	0	17.25
+RowsF0N40	other faces	32	0	91.02
+RowsF0N72	other faces	32	0	89.6
+RowsF0N8	other faces	32	0	88.76
+RowsF1N0	other faces	8	0	12.88
+RowsF1N104	other faces	32	0	72.94
+RowsF1N136	other faces	32	0	73.6
+RowsF1N168	other faces	32	0	68.92
+RowsF1N200	other faces	32	0	74.2
+RowsF1N232	other faces	32	0	75.01
+RowsF1N264	other faces	32	0	75.74
+RowsF1N296	other faces	16	0	38.65
+RowsF1N40	other faces	32	0	67.72
+RowsF1N72	other faces	32	0	88.49
+RowsF1N8	other faces	32	0	64.56
+RowsF4N0	other faces	8	0	20.62
+RowsF4N104	other faces	32	0	76.05
+RowsF4N136	other faces	31	0	74.67
+RowsF4N40	other faces	32	0	72.42
+RowsF4N72	other faces	32	0	74.09
+RowsF4N8	other faces	32	0	71.06
+RowsF5N0	other faces	8	0	12.85
+RowsF5N104	other faces	32	0	72.87
+RowsF5N136	other faces	32	0	68.61
+RowsF5N168	other faces	32	0	64.14
+RowsF5N200	other faces	32	0	82.96
+RowsF5N232	other faces	32	0	82.32
+RowsF5N264	other faces	32	0	86.77
+RowsF5N296	other faces	32	0	88.25
+RowsF5N328	other faces	32	0	77.54
+RowsF5N360	other faces	32	0	77.14
+RowsF5N392	other faces	32	0	73.57
+RowsF5N40	other faces	32	0	68.32
+RowsF5N424	other faces	32	0	74.15
+RowsF5N456	other faces	32	0	81.54
+RowsF5N488	other faces	32	0	82.62
+RowsF5N520	other faces	32	0	91.39
+RowsF5N552	other faces	22	0	64.49
+RowsF5N72	other faces	32	0	70.2
+RowsF5N8	other faces	32	0	53.64
+SignsF2N0	retained	32	0	26.07
+SignsF2N1024	retained	32	0	30.18
+SignsF2N1056	retained	32	0	30.18
+SignsF2N1088	retained	32	0	30.13
+SignsF2N1120	retained	32	0	31.29
+SignsF2N1152	retained	32	0	34.07
+SignsF2N1184	retained	32	0	29.99
+SignsF2N1216	retained	32	0	32.08
+SignsF2N1248	retained	18	0	25.09
+SignsF2N128	retained	32	0	32.18
+SignsF2N160	retained	32	0	31.65
+SignsF2N192	retained	32	0	29.57
+SignsF2N224	retained	32	0	23.29
+SignsF2N256	retained	32	0	28.64
+SignsF2N288	retained	32	0	29.41
+SignsF2N32	retained	32	0	33.07
+SignsF2N320	retained	32	0	34
+SignsF2N352	retained	32	0	29.58
+SignsF2N384	retained	32	0	34.29
+SignsF2N416	retained	32	0	33.09
+SignsF2N448	retained	32	0	35.77
+SignsF2N480	retained	32	0	34.78
+SignsF2N512	retained	32	0	36.2
+SignsF2N544	retained	32	0	35.57
+SignsF2N576	retained	32	0	36.78
+SignsF2N608	retained	32	0	34.27
+SignsF2N64	retained	32	0	32.76
+SignsF2N640	retained	32	0	23.1
+SignsF2N672	retained	32	0	22.92
+SignsF2N704	retained	32	0	25.61
+SignsF2N736	retained	32	0	26.7
+SignsF2N768	retained	32	0	29.16
+SignsF2N800	retained	32	0	27.78
+SignsF2N832	retained	32	0	29.57
+SignsF2N864	retained	32	0	27.58
+SignsF2N896	retained	32	0	28.75
+SignsF2N928	retained	32	0	37.8
+SignsF2N96	retained	32	0	31.91
+SignsF2N960	retained	32	0	29.6
+SignsF2N992	retained	32	0	27.9
+SignsF6N0	retained	32	0	32.76
+SignsF6N128	retained	32	0	23.23
+SignsF6N160	retained	32	0	25.18
+SignsF6N192	retained	32	0	23.33
+SignsF6N224	retained	32	0	24.27
+SignsF6N256	retained	32	0	24.14
+SignsF6N288	retained	32	0	24.51
+SignsF6N32	retained	32	0	23.82
+SignsF6N320	retained	32	0	25.87
+SignsF6N352	retained	32	0	26.48
+SignsF6N384	retained	32	0	26.18
+SignsF6N416	retained	32	0	28.99
+SignsF6N448	retained	32	0	28.4
+SignsF6N480	retained	32	0	29.75
+SignsF6N512	retained	32	0	29.91
+SignsF6N544	retained	32	0	31.27
+SignsF6N576	retained	32	0	32.56
+SignsF6N608	retained	32	0	35.47
+SignsF6N64	retained	32	0	23.81
+SignsF6N640	retained	32	0	40.04
+SignsF6N672	retained	32	0	41.22
+SignsF6N704	retained	32	0	39.51
+SignsF6N736	retained	32	0	40.3
+SignsF6N768	retained	32	0	40.62
+SignsF6N800	retained	32	0	40.35
+SignsF6N832	retained	12	0	18.25
+SignsF6N96	retained	32	0	22.74

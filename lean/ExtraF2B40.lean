@@ -1,0 +1,163 @@
+module
+
+public import ExtraFaces
+
+@[expose] public section
+namespace FivePairs.ExtraFaces
+open Cover
+set_option maxRecDepth 32768
+set_option maxHeartbeats 40000000
+set_option Elab.async false
+
+private def uExtraF2B40X := ((Job.root corner2).follow [false, true, true, true, false, true, true])
+private def uExtraF2B40X0 := uExtraF2B40X.child false
+private def uExtraF2B40X00 := uExtraF2B40X0.child false
+private theorem pExtraF2B40X00 : Done test (-1) uExtraF2B40X00 := ⟨by decide +kernel⟩
+private def uExtraF2B40X01 := uExtraF2B40X0.child true
+private def uExtraF2B40X010 := uExtraF2B40X01.child false
+private def uExtraF2B40X0100 := uExtraF2B40X010.child false
+private theorem pExtraF2B40X0100 : Done test (-1) uExtraF2B40X0100 := ⟨by decide +kernel⟩
+private def uExtraF2B40X0101 := uExtraF2B40X010.child true
+private theorem pExtraF2B40X0101 : Done test (-1) uExtraF2B40X0101 := ⟨by decide +kernel⟩
+private theorem pExtraF2B40X010 : Done test (-1) uExtraF2B40X010 :=
+  Done.join (x := uExtraF2B40X010) (by decide +kernel) pExtraF2B40X0100 pExtraF2B40X0101
+private def uExtraF2B40X011 := uExtraF2B40X01.child true
+private def uExtraF2B40X0110 := uExtraF2B40X011.child false
+private theorem pExtraF2B40X0110 : Done test (-1) uExtraF2B40X0110 := ⟨by decide +kernel⟩
+private def uExtraF2B40X0111 := uExtraF2B40X011.child true
+private theorem pExtraF2B40X0111 : Done test (-1) uExtraF2B40X0111 := ⟨by decide +kernel⟩
+private theorem pExtraF2B40X011 : Done test (-1) uExtraF2B40X011 :=
+  Done.join (x := uExtraF2B40X011) (by decide +kernel) pExtraF2B40X0110 pExtraF2B40X0111
+private theorem pExtraF2B40X01 : Done test (-1) uExtraF2B40X01 :=
+  Done.join (x := uExtraF2B40X01) (by decide +kernel) pExtraF2B40X010 pExtraF2B40X011
+private theorem pExtraF2B40X0 : Done test (-1) uExtraF2B40X0 :=
+  Done.join (x := uExtraF2B40X0) (by decide +kernel) pExtraF2B40X00 pExtraF2B40X01
+private def uExtraF2B40X1 := uExtraF2B40X.child true
+private def uExtraF2B40X10 := uExtraF2B40X1.child false
+private def uExtraF2B40X100 := uExtraF2B40X10.child false
+private def uExtraF2B40X1000 := uExtraF2B40X100.child false
+private theorem pExtraF2B40X1000 : Done test (-1) uExtraF2B40X1000 := ⟨by decide +kernel⟩
+private def uExtraF2B40X1001 := uExtraF2B40X100.child true
+private theorem pExtraF2B40X1001 : Done test (-1) uExtraF2B40X1001 := ⟨by decide +kernel⟩
+private theorem pExtraF2B40X100 : Done test (-1) uExtraF2B40X100 :=
+  Done.join (x := uExtraF2B40X100) (by decide +kernel) pExtraF2B40X1000 pExtraF2B40X1001
+private def uExtraF2B40X101 := uExtraF2B40X10.child true
+private def uExtraF2B40X1010 := uExtraF2B40X101.child false
+private theorem pExtraF2B40X1010 : Done test (-1) uExtraF2B40X1010 := ⟨by decide +kernel⟩
+private def uExtraF2B40X1011 := uExtraF2B40X101.child true
+private theorem pExtraF2B40X1011 : Done test (-1) uExtraF2B40X1011 := ⟨by decide +kernel⟩
+private theorem pExtraF2B40X101 : Done test (-1) uExtraF2B40X101 :=
+  Done.join (x := uExtraF2B40X101) (by decide +kernel) pExtraF2B40X1010 pExtraF2B40X1011
+private theorem pExtraF2B40X10 : Done test (-1) uExtraF2B40X10 :=
+  Done.join (x := uExtraF2B40X10) (by decide +kernel) pExtraF2B40X100 pExtraF2B40X101
+private def uExtraF2B40X11 := uExtraF2B40X1.child true
+private def uExtraF2B40X110 := uExtraF2B40X11.child false
+private def uExtraF2B40X1100 := uExtraF2B40X110.child false
+private def uExtraF2B40X11000 := uExtraF2B40X1100.child false
+private def uExtraF2B40X110000 := uExtraF2B40X11000.child false
+private theorem pExtraF2B40X110000 : Done test (-1) uExtraF2B40X110000 := ⟨by decide +kernel⟩
+private def uExtraF2B40X110001 := uExtraF2B40X11000.child true
+private theorem pExtraF2B40X110001 : Done test (-1) uExtraF2B40X110001 := ⟨by decide +kernel⟩
+private theorem pExtraF2B40X11000 : Done test (-1) uExtraF2B40X11000 :=
+  Done.join (x := uExtraF2B40X11000) (by decide +kernel) pExtraF2B40X110000 pExtraF2B40X110001
+private def uExtraF2B40X11001 := uExtraF2B40X1100.child true
+private def uExtraF2B40X110010 := uExtraF2B40X11001.child false
+private theorem pExtraF2B40X110010 : Done test (-1) uExtraF2B40X110010 := ⟨by decide +kernel⟩
+private def uExtraF2B40X110011 := uExtraF2B40X11001.child true
+private def uExtraF2B40X1100110 := uExtraF2B40X110011.child false
+private theorem pExtraF2B40X1100110 : Done test (-1) uExtraF2B40X1100110 := ⟨by decide +kernel⟩
+private def uExtraF2B40X1100111 := uExtraF2B40X110011.child true
+private theorem pExtraF2B40X1100111 : Done test (-1) uExtraF2B40X1100111 := ⟨by decide +kernel⟩
+private theorem pExtraF2B40X110011 : Done test (-1) uExtraF2B40X110011 :=
+  Done.join (x := uExtraF2B40X110011) (by decide +kernel) pExtraF2B40X1100110 pExtraF2B40X1100111
+private theorem pExtraF2B40X11001 : Done test (-1) uExtraF2B40X11001 :=
+  Done.join (x := uExtraF2B40X11001) (by decide +kernel) pExtraF2B40X110010 pExtraF2B40X110011
+private theorem pExtraF2B40X1100 : Done test (-1) uExtraF2B40X1100 :=
+  Done.join (x := uExtraF2B40X1100) (by decide +kernel) pExtraF2B40X11000 pExtraF2B40X11001
+private def uExtraF2B40X1101 := uExtraF2B40X110.child true
+private def uExtraF2B40X11010 := uExtraF2B40X1101.child false
+private def uExtraF2B40X110100 := uExtraF2B40X11010.child false
+private theorem pExtraF2B40X110100 : Done test (-1) uExtraF2B40X110100 := ⟨by decide +kernel⟩
+private def uExtraF2B40X110101 := uExtraF2B40X11010.child true
+private def uExtraF2B40X1101010 := uExtraF2B40X110101.child false
+private theorem pExtraF2B40X1101010 : Done test (-1) uExtraF2B40X1101010 := ⟨by decide +kernel⟩
+private def uExtraF2B40X1101011 := uExtraF2B40X110101.child true
+private theorem pExtraF2B40X1101011 : Done test (-1) uExtraF2B40X1101011 := ⟨by decide +kernel⟩
+private theorem pExtraF2B40X110101 : Done test (-1) uExtraF2B40X110101 :=
+  Done.join (x := uExtraF2B40X110101) (by decide +kernel) pExtraF2B40X1101010 pExtraF2B40X1101011
+private theorem pExtraF2B40X11010 : Done test (-1) uExtraF2B40X11010 :=
+  Done.join (x := uExtraF2B40X11010) (by decide +kernel) pExtraF2B40X110100 pExtraF2B40X110101
+private def uExtraF2B40X11011 := uExtraF2B40X1101.child true
+private def uExtraF2B40X110110 := uExtraF2B40X11011.child false
+private theorem pExtraF2B40X110110 : Done test (-1) uExtraF2B40X110110 := ⟨by decide +kernel⟩
+private def uExtraF2B40X110111 := uExtraF2B40X11011.child true
+private def uExtraF2B40X1101110 := uExtraF2B40X110111.child false
+private theorem pExtraF2B40X1101110 : Done test (-1) uExtraF2B40X1101110 := ⟨by decide +kernel⟩
+private def uExtraF2B40X1101111 := uExtraF2B40X110111.child true
+private theorem pExtraF2B40X1101111 : Done test (-1) uExtraF2B40X1101111 := ⟨by decide +kernel⟩
+private theorem pExtraF2B40X110111 : Done test (-1) uExtraF2B40X110111 :=
+  Done.join (x := uExtraF2B40X110111) (by decide +kernel) pExtraF2B40X1101110 pExtraF2B40X1101111
+private theorem pExtraF2B40X11011 : Done test (-1) uExtraF2B40X11011 :=
+  Done.join (x := uExtraF2B40X11011) (by decide +kernel) pExtraF2B40X110110 pExtraF2B40X110111
+private theorem pExtraF2B40X1101 : Done test (-1) uExtraF2B40X1101 :=
+  Done.join (x := uExtraF2B40X1101) (by decide +kernel) pExtraF2B40X11010 pExtraF2B40X11011
+private theorem pExtraF2B40X110 : Done test (-1) uExtraF2B40X110 :=
+  Done.join (x := uExtraF2B40X110) (by decide +kernel) pExtraF2B40X1100 pExtraF2B40X1101
+private def uExtraF2B40X111 := uExtraF2B40X11.child true
+private def uExtraF2B40X1110 := uExtraF2B40X111.child false
+private def uExtraF2B40X11100 := uExtraF2B40X1110.child false
+private def uExtraF2B40X111000 := uExtraF2B40X11100.child false
+private theorem pExtraF2B40X111000 : Done test (-1) uExtraF2B40X111000 := ⟨by decide +kernel⟩
+private def uExtraF2B40X111001 := uExtraF2B40X11100.child true
+private theorem pExtraF2B40X111001 : Done test (-1) uExtraF2B40X111001 := ⟨by decide +kernel⟩
+private theorem pExtraF2B40X11100 : Done test (-1) uExtraF2B40X11100 :=
+  Done.join (x := uExtraF2B40X11100) (by decide +kernel) pExtraF2B40X111000 pExtraF2B40X111001
+private def uExtraF2B40X11101 := uExtraF2B40X1110.child true
+private def uExtraF2B40X111010 := uExtraF2B40X11101.child false
+private theorem pExtraF2B40X111010 : Done test (-1) uExtraF2B40X111010 := ⟨by decide +kernel⟩
+private def uExtraF2B40X111011 := uExtraF2B40X11101.child true
+private def uExtraF2B40X1110110 := uExtraF2B40X111011.child false
+private theorem pExtraF2B40X1110110 : Done test (-1) uExtraF2B40X1110110 := ⟨by decide +kernel⟩
+private def uExtraF2B40X1110111 := uExtraF2B40X111011.child true
+private theorem pExtraF2B40X1110111 : Done test (-1) uExtraF2B40X1110111 := ⟨by decide +kernel⟩
+private theorem pExtraF2B40X111011 : Done test (-1) uExtraF2B40X111011 :=
+  Done.join (x := uExtraF2B40X111011) (by decide +kernel) pExtraF2B40X1110110 pExtraF2B40X1110111
+private theorem pExtraF2B40X11101 : Done test (-1) uExtraF2B40X11101 :=
+  Done.join (x := uExtraF2B40X11101) (by decide +kernel) pExtraF2B40X111010 pExtraF2B40X111011
+private theorem pExtraF2B40X1110 : Done test (-1) uExtraF2B40X1110 :=
+  Done.join (x := uExtraF2B40X1110) (by decide +kernel) pExtraF2B40X11100 pExtraF2B40X11101
+private def uExtraF2B40X1111 := uExtraF2B40X111.child true
+private def uExtraF2B40X11110 := uExtraF2B40X1111.child false
+private def uExtraF2B40X111100 := uExtraF2B40X11110.child false
+private theorem pExtraF2B40X111100 : Done test (-1) uExtraF2B40X111100 := ⟨by decide +kernel⟩
+private def uExtraF2B40X111101 := uExtraF2B40X11110.child true
+private theorem pExtraF2B40X111101 : Done test (-1) uExtraF2B40X111101 := ⟨by decide +kernel⟩
+private theorem pExtraF2B40X11110 : Done test (-1) uExtraF2B40X11110 :=
+  Done.join (x := uExtraF2B40X11110) (by decide +kernel) pExtraF2B40X111100 pExtraF2B40X111101
+private def uExtraF2B40X11111 := uExtraF2B40X1111.child true
+private def uExtraF2B40X111110 := uExtraF2B40X11111.child false
+private theorem pExtraF2B40X111110 : Done test (-1) uExtraF2B40X111110 := ⟨by decide +kernel⟩
+private def uExtraF2B40X111111 := uExtraF2B40X11111.child true
+private def uExtraF2B40X1111110 := uExtraF2B40X111111.child false
+private theorem pExtraF2B40X1111110 : Done test (-1) uExtraF2B40X1111110 := ⟨by decide +kernel⟩
+private def uExtraF2B40X1111111 := uExtraF2B40X111111.child true
+private theorem pExtraF2B40X1111111 : Done test (-1) uExtraF2B40X1111111 := ⟨by decide +kernel⟩
+private theorem pExtraF2B40X111111 : Done test (-1) uExtraF2B40X111111 :=
+  Done.join (x := uExtraF2B40X111111) (by decide +kernel) pExtraF2B40X1111110 pExtraF2B40X1111111
+private theorem pExtraF2B40X11111 : Done test (-1) uExtraF2B40X11111 :=
+  Done.join (x := uExtraF2B40X11111) (by decide +kernel) pExtraF2B40X111110 pExtraF2B40X111111
+private theorem pExtraF2B40X1111 : Done test (-1) uExtraF2B40X1111 :=
+  Done.join (x := uExtraF2B40X1111) (by decide +kernel) pExtraF2B40X11110 pExtraF2B40X11111
+private theorem pExtraF2B40X111 : Done test (-1) uExtraF2B40X111 :=
+  Done.join (x := uExtraF2B40X111) (by decide +kernel) pExtraF2B40X1110 pExtraF2B40X1111
+private theorem pExtraF2B40X11 : Done test (-1) uExtraF2B40X11 :=
+  Done.join (x := uExtraF2B40X11) (by decide +kernel) pExtraF2B40X110 pExtraF2B40X111
+private theorem pExtraF2B40X1 : Done test (-1) uExtraF2B40X1 :=
+  Done.join (x := uExtraF2B40X1) (by decide +kernel) pExtraF2B40X10 pExtraF2B40X11
+private theorem pExtraF2B40X : Done test (-1) uExtraF2B40X :=
+  Done.join (x := uExtraF2B40X) (by decide +kernel) pExtraF2B40X0 pExtraF2B40X1
+
+theorem ExtraF2B40 : Done test (-1) ((Job.root corner2).follow [false, true, true, true, false, true, true]) := pExtraF2B40X
+#print axioms FivePairs.ExtraFaces.ExtraF2B40
+
+end FivePairs.ExtraFaces
